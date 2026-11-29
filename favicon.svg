@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Honey n Coffee">
-  <rect width="64" height="64" rx="14" fill="#1A120B"/>
-  <path fill="#E0A84A" d="M32 10c.4 0 10 12.2 10 20.2A10 10 0 1 1 22 30.2C22 22.2 31.6 10 32 10z"/>
-  <ellipse cx="32" cy="48" rx="11" ry="7.5" fill="#C9892E"/>
-  <ellipse cx="32" cy="47" rx="7" ry="4.2" fill="#24170F" opacity=".45"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#FBF7F0"/>
+  <path fill="#D4A017" d="M16 5.2 25 10.2v11.6L16 26.8 7 21.8V10.2L16 5.2z"/>
+  <path fill="#FBF7F0" d="M16 10.2 21.2 13.2v6.6L16 22.8 10.8 19.8v-6.6L16 10.2z"/>
 </svg>

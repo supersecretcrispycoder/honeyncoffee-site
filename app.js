@@ -1,140 +1,215 @@
 (() => {
+  const PRODUCTS = {
+    wildflower: { price: 14, unit: "350 g" },
+    acacia: { price: 16, unit: "350 g" },
+    buckwheat: { price: 15, unit: "350 g" },
+    comb: { price: 18, unit: "250 g" },
+    house: { price: 16, unit: "250 g" },
+    morning: { price: 16, unit: "250 g" },
+    process: { price: 18, unit: "250 g" },
+    espresso: { price: 17, unit: "250 g" },
+    morningbox: { price: 32, unit: "" },
+    hive: { price: 46, unit: "" }
+  };
+
   const I18N = {
     en: {
       skip: "Skip to content",
-      brand: "Honey n Coffee",
       nav_shop: "The pantry",
+      nav_gifts: "Gifts",
       nav_cup: "The cup",
-      nav_story: "Story",
+      nav_story: "Our story",
+      nav_faq: "FAQ",
       nav_order: "Order",
       menu: "Open menu",
       close_menu: "Close menu",
-      hero_kicker: "Honey & coffee",
-      hero_title: "Warmth, jarred and poured.",
-      hero_lead: "Small-batch honey and carefully roasted coffee — to take home, or to drink slowly.",
+      cart_label: "Your order",
+      hero_kicker: "Honey and coffee",
+      hero_title: "A jar of honey. A bag of coffee. A slow morning.",
+      hero_lead: "We jar honey in season and roast coffee in small lots — for your table, and for someone you love.",
       cta_shop: "See the pantry",
-      cta_cup: "The cup",
-      cta_order: "Order",
-      man_kicker: "The idea",
-      man_pull: "Two warm things, kept side by side: the sweetness of the comb, and the depth of the roast.",
-      man_body: "Honey n Coffee is a small shop for people who like both. We jar honey in season, roast coffee in modest lots, and pour a short list of drinks when the counter is open. Nothing here is hurried, and nothing claims to be more than it is.",
+      b1_t: "Small-batch",
+      b1_d: "Honey jarred as it comes in, coffee roasted in modest lots — never more than we can watch over.",
+      b2_t: "In season",
+      b2_d: "Wildflower, acacia or buckwheat — the jar reflects the meadow, not a formula.",
+      b3_t: "Ready to give",
+      b3_d: "Boxes packed with care, for a birthday, a thank-you, or a quiet morning together.",
       shop_kicker: "To take home",
       shop_title: "The pantry",
-      shop_lede: "Jars of honey, bags of coffee, and a couple of boxes meant to be given away. Write to us on Instagram to set an order aside.",
-      p1_name: "Wildflower honey",
-      p1_desc: "A changing floral jar, gathered in season. Bright at the start, with a long, soft finish. 350 g.",
-      p2_name: "Acacia honey",
-      p2_desc: "Pale, mild, and slow to crystallize. The one we reach for in a cup of tea, or over fruit. 350 g.",
-      p3_name: "Buckwheat honey",
-      p3_desc: "Dark, mineral, and a little malty. For toast, for baking, or for anyone who likes a deeper jar. 350 g.",
-      p4_name: "Comb honey",
-      p4_desc: "A piece of the hive itself, set in the jar. Tear, spread, or eat as it is. About 250 g.",
-      p5_name: "House blend",
-      p5_desc: "Our everyday roast: chocolate, a little dried fruit, and a clean finish. 250 g, whole bean or ground.",
-      p6_name: "Morning roast",
-      p6_desc: "Lighter in the cup, with honeyed citrus and a gentle acidity. Made for a quiet first pour. 250 g.",
-      p7_name: "Honey process",
-      p7_desc: "A coffee dried with some of the fruit still on the bean — not honey in the bag, but a related sweetness. 250 g.",
-      p8_name: "Evening espresso",
-      p8_desc: "A deeper roast for milk and for the end of the day. Cocoa, brown sugar, a low hum. 250 g.",
-      p9_name: "The Morning Box",
-      p9_desc: "One jar of wildflower honey and a 250 g bag of the morning roast, packed together.",
-      p10_name: "Hive & Roast",
-      p10_desc: "Two honeys — one light, one dark — and a bag of the house blend. A gift that needs no explanation.",
+      shop_lede: "Add what you would like to a list, then send it to us on Instagram. We will write back with what we have, and how to collect it.",
+      p_wildflower: "Wildflower honey",
+      p_wildflower_d: "A changing floral jar, gathered in season. Bright at the start, with a long, soft finish.",
+      p_acacia: "Acacia honey",
+      p_acacia_d: "Pale, mild, and slow to crystallize. The one we reach for in a cup of tea, or over fruit.",
+      p_buckwheat: "Buckwheat honey",
+      p_buckwheat_d: "Dark, mineral, and a little malty. For toast, for baking, or for anyone who likes a deeper jar.",
+      p_comb: "Comb honey",
+      p_comb_d: "A piece of the hive itself, set in the jar. Tear, spread, or eat as it is.",
+      p_house: "House blend",
+      p_house_d: "Our everyday roast: chocolate, a little dried fruit, and a clean finish. Whole bean or ground.",
+      p_morning: "Morning roast",
+      p_morning_d: "Lighter in the cup, with honeyed citrus and a gentle acidity. Made for a quiet first pour.",
+      p_process: "Honey process",
+      p_process_d: "A coffee dried with some of the fruit still on the bean — not honey in the bag, but a related sweetness.",
+      p_espresso: "Evening espresso",
+      p_espresso_d: "A deeper roast for milk and for the end of the day. Cocoa, brown sugar, a low hum.",
+      gifts_kicker: "To give",
+      gifts_title: "Gift boxes",
+      gifts_lede: "Two boxes we pack by hand. Tell us if it is a gift — we will wrap it so it feels like one.",
+      p_morningbox: "The Morning Box",
+      p_morningbox_d: "One jar of wildflower honey and a 250 g bag of the morning roast, packed together.",
+      p_hive: "Hive & Roast",
+      p_hive_d: "Two honeys — one light, one dark — and a bag of the house blend. A gift that needs no explanation.",
+      use_kicker: "At the table",
+      use_title: "On bread, in a cup, over fruit.",
+      use_body: "A spoon of wildflower honey on warm toast. A darker jar stirred into evening coffee. Comb, torn and eaten as it is. There is no single right way — only a slow one.",
       cup_kicker: "To drink",
       cup_title: "The cup",
       cup_lede: "A short list we pour when the counter is open. Ask on Instagram for a time to come by — we do not keep a public street listing here.",
-      d1_name: "Honey latte",
-      d1_desc: "Espresso, steamed milk, and a spoon of wildflower honey.",
-      d2_name: "Salted honey cappuccino",
-      d2_desc: "A firmer foam, a darker honey, and a pinch of salt.",
-      d3_name: "Honey cold brew",
-      d3_desc: "Long-steeped coffee, stirred with honey and poured over ice.",
-      d4_name: "Espresso and comb",
-      d4_desc: "A short espresso with a small piece of comb honey on the side.",
-      d5_name: "The house pour",
-      d5_desc: "The blend of the day, as a simple filter coffee.",
-      story_kicker: "About us",
-      story_title: "Hive and roast",
-      story_p1: "The name is the whole idea. Honey first, because it is older, and slower. Coffee beside it, because a morning often wants both.",
-      story_p2: "We work with honey as it comes in — wildflower when the meadows are open, acacia when it is pale and clear, buckwheat when we want something darker. The jars are dated by the season, not dressed up as something they are not.",
-      story_p3: "The coffee is roasted in small lots and bagged for the week. One house blend you can rely on, a lighter morning roast, a honey-processed lot when we have it, and an espresso for milk.",
-      story_p4: "If you already know which jar or bag you want, write to us. If you would rather stand at the counter and decide with a cup in your hand, ask for a time. Either way, it should feel unhurried.",
+      d_latte: "Honey latte",
+      d_latte_d: "Espresso, steamed milk, and a spoon of wildflower honey.",
+      d_cap: "Salted honey cappuccino",
+      d_cap_d: "A firmer foam, a darker honey, and a pinch of salt.",
+      d_cold: "Honey cold brew",
+      d_cold_d: "Long-steeped coffee, stirred with honey and poured over ice.",
+      d_comb: "Espresso and comb",
+      d_comb_d: "A short espresso with a small piece of comb honey on the side.",
+      d_pour: "The house pour",
+      d_pour_d: "The blend of the day, as a simple filter coffee.",
+      story_kicker: "Our story",
+      story_title: "Made slowly, given warmly.",
+      story_p1: "We started Honey n Coffee for a simple reason: a morning often wants both. Something gold on a slice of bread, and a cup that warms your hands.",
+      story_p2: "The honey comes in as the meadows allow — wildflower when it is bright, acacia when it is pale and clear, buckwheat when we want a darker jar. We taste it with a spoon, slowly, and we date the jars by the season.",
+      story_p3: "The coffee is roasted in small lots and bagged for the week. One house blend you can rely on, a lighter morning roast, and an espresso for milk. When we have a honey-processed lot, we keep it for people who like a little fruit in the cup.",
+      story_p4: "If you already know what you want, write to us. If you would rather decide with a cup in your hand, ask for a time to come by. Either way, you should feel looked after.",
+      faq_kicker: "Questions",
+      faq_title: "A few things people ask.",
+      faq1_q: "How do I order?",
+      faq1_a: "Add what you would like to the list on this page, then send it to us on Instagram — or simply write to @honeyncoffee and tell us. We will reply with what we have, how to pay, and how to collect.",
+      faq2_q: "Can I come in for a cup?",
+      faq2_a: "Yes. Ask us for a time. We do not publish a street address here, so that a visit can stay unhurried and by arrangement.",
+      faq3_q: "Do you deliver?",
+      faq3_a: "Tell us where you are, and we will say what we can do. Sometimes we can send a box; sometimes it is easier to collect. We would rather be honest than promise a service we cannot keep.",
+      faq4_q: "What is in the gift boxes?",
+      faq4_a: "The Morning Box holds a jar of wildflower honey and a 250 g bag of the morning roast. Hive & Roast holds two honeys — one light, one dark — and a bag of the house blend. If you would like a note slipped in, just say so.",
       order_kicker: "How to order",
-      order_title: "Send a message.",
-      order_lede: "We take orders on Instagram. Tell us what you would like — a jar, a bag, a gift box, or a time to come in for a cup — and how many. We will write back with what we have, how to pay, and how to collect. There is no form on this page, and no phone number to keep you waiting on.",
+      order_title: "Send us a message.",
+      order_lede: "Build a list from the pantry, or just write. Tell us what you would like — a jar, a bag, a gift box, or a time to come in for a cup. We will write back. There is no form on this page, and no phone number to keep you waiting on.",
       ig: "Message @honeyncoffee",
       footer_tag: "Honey, coffee, and a short list of cups.",
-      credits: "Photographs from Unsplash and Pexels, including work by Roman Odintsov, Ekaterina Belinskaya, and Mykhailo Kaparchuk.",
-      copy: "Honey n Coffee"
+      credits: "Photographs from Pexels, including work by Adonyi Gábor, Roman Odintsov, Ekaterina Belinskaya, Mykhailo Kaparchuk, Oleh Korzh, Antoni Shkraba and Ebru Doğan.",
+      add: "Add to order",
+      added: "Added",
+      cart_title: "Your order",
+      cart_close: "Close",
+      cart_empty: "Your list is empty. Add a jar, a bag, or a box from the pantry.",
+      cart_total: "Total",
+      cart_hint: "Copy the message, then send it to us on Instagram. We will confirm what we have.",
+      cart_copy: "Copy message",
+      cart_copied: "Copied",
+      cart_ig: "Open Instagram",
+      remove: "Remove",
+      msg_hello: "Hello! I would like to order from Honey n Coffee:",
+      msg_thanks: "Thank you!"
     },
     uk: {
       skip: "Перейти до змісту",
-      brand: "Honey n Coffee",
       nav_shop: "Комора",
+      nav_gifts: "Подарунки",
       nav_cup: "Чашка",
       nav_story: "Історія",
+      nav_faq: "Запитання",
       nav_order: "Замовити",
       menu: "Відкрити меню",
       close_menu: "Закрити меню",
+      cart_label: "Ваше замовлення",
       hero_kicker: "Мед і кава",
-      hero_title: "Тепло — у банці й у чашці.",
-      hero_lead: "Невеликі партії меду і дбайливо обсмажена кава — з собою додому або щоб пити не поспішаючи.",
+      hero_title: "Банка меду. Пакет кави. Неквапливий ранок.",
+      hero_lead: "Ми наливаємо мед у банки, коли він є в сезоні, і обсмажуємо каву невеликими партіями — для вашого столу і для тих, кого хочеться потішити.",
       cta_shop: "До комори",
-      cta_cup: "Чашка",
-      cta_order: "Замовити",
-      man_kicker: "Задум",
-      man_pull: "Дві теплі речі поруч: солодкість стільників і глибина обсмаження.",
-      man_body: "Honey n Coffee — невелика крамниця для тих, хто любить і те, й інше. Ми розливаємо мед у сезон, обсмажуємо каву невеликими партіями й готуємо короткий список напоїв, коли відчинена стійка. Тут нічого не роблять поспіхом і нічого не видають за більше, ніж воно є.",
+      b1_t: "Невеликі партії",
+      b1_d: "Мед — як тільки він з’являється, кава — скромними обсмаженнями. Ніколи більше, ніж можемо простежити самі.",
+      b2_t: "З сезону",
+      b2_d: "Різнотрав’я, акація чи гречка — банка відображає луку, а не формулу.",
+      b3_t: "Готово дарувати",
+      b3_d: "Скриньки, зібрані вручну: на день народження, як подяка, або для тихого спільного ранку.",
       shop_kicker: "З собою",
       shop_title: "Комора",
-      shop_lede: "Банки меду, пакети кави і кілька скриньок, які хочеться дарувати. Напишіть нам у Instagram, щоб відкласти замовлення.",
-      p1_name: "Мед із різнотрав’я",
-      p1_desc: "Квіткова банка, яка змінюється з сезоном. Яскрава на початку, з м’яким, довгим післясмаком. 350 г.",
-      p2_name: "Акацієвий мед",
-      p2_desc: "Світлий, ніжний, довго не кристалізується. Для чаю або до фруктів. 350 г.",
-      p3_name: "Гречаний мед",
-      p3_desc: "Темний, з мінеральною й трохи солодовою нотою. На хліб, у випічку, або просто якщо хочеться глибшого смаку. 350 г.",
-      p4_name: "Мед у стільниках",
-      p4_desc: "Шматочок самого вулика в банці. Відламати, намазати або їсти так. Близько 250 г.",
-      p5_name: "Фірмова суміш",
-      p5_desc: "Наша щоденна кава: шоколад, трохи сухофруктів і чистий фініш. 250 г, зерно або помел.",
-      p6_name: "Ранкове обсмаження",
-      p6_desc: "Світліша в чашці, з медово-цитрусовою нотою і м’якою кислотністю. Для тихої першої кави. 250 г.",
-      p7_name: "Honey process",
-      p7_desc: "Кава, висушена з частиною плоду на зерні — не мед у пакеті, але споріднена солодкість. 250 г.",
-      p8_name: "Вечірній еспресо",
-      p8_desc: "Глибше обсмаження для молока й для кінця дня. Какао, коричневий цукор, низький гул. 250 г.",
-      p9_name: "Ранкова скринька",
-      p9_desc: "Банка меду з різнотрав’я і 250 г ранкового обсмаження, разом.",
-      p10_name: "Вулик і обсмаження",
-      p10_desc: "Два меди — світлий і темний — і пакет фірмової суміші. Подарунок, який не треба пояснювати.",
+      shop_lede: "Додайте, що хочете, до списку, а тоді надішліть його нам в Instagram. Ми відповімо, що є і як забрати.",
+      p_wildflower: "Мед різнотрав’я",
+      p_wildflower_d: "Квіткова банка, яка змінюється з сезоном. На початку ясна, з м’яким довгим фінішем.",
+      p_acacia: "Акацієвий мед",
+      p_acacia_d: "Світлий, ніжний і повільно кристалізується. Той, по який тягнемося до чаю чи до фруктів.",
+      p_buckwheat: "Гречаний мед",
+      p_buckwheat_d: "Темний, мінеральний, трохи солодовий. На тост, у випічку, або якщо любите глибшу банку.",
+      p_comb: "Мед у стільниках",
+      p_comb_d: "Шматочок самого вулика в банці. Розірвіть, намастіть або їжте так.",
+      p_house: "Домашня суміш",
+      p_house_d: "Наше щоденне обсмаження: шоколад, трохи сухофруктів і чистий фініш. У зернах або мелена.",
+      p_morning: "Ранкове обсмаження",
+      p_morning_d: "Світліше в чашці, з медовим цитрусом і м’якою кислотністю. Для тихої першої порції.",
+      p_process: "Хані-процес",
+      p_process_d: "Кава, висушена з частиною м’якоті на зерні — не мед у пакеті, але споріднена солодкість.",
+      p_espresso: "Вечірній еспресо",
+      p_espresso_d: "Глибше обсмаження до молока і до кінця дня. Какао, коричневий цукор, тихий гул.",
+      gifts_kicker: "На подарунок",
+      gifts_title: "Подарункові скриньки",
+      gifts_lede: "Дві скриньки, які збираємо руками. Скажіть, якщо це подарунок — упакуємо так, щоб це було видно.",
+      p_morningbox: "Ранкова скринька",
+      p_morningbox_d: "Банка меду різнотрав’я і 250 г ранкового обсмаження, зібрані разом.",
+      p_hive: "Вулик і обсмаження",
+      p_hive_d: "Два меди — світлий і темний — і пакет домашньої суміші. Подарунок, який не треба пояснювати.",
+      use_kicker: "За столом",
+      use_title: "На хліб, у чашку, на фрукти.",
+      use_body: "Ложка меду різнотрав’я на теплий тост. Темніша банка, розмішана у вечірню каву. Стільники, розірвані й з’їдені так. Правильного способу немає — є лише неквапливий.",
       cup_kicker: "Випити",
       cup_title: "Чашка",
-      cup_lede: "Коротке меню, яке ми готуємо, коли відчинена стійка. Запитайте в Instagram, коли завітати — адреси на цій сторінці немає.",
-      d1_name: "Лате з медом",
-      d1_desc: "Еспресо, збите молоко і ложка меду з різнотрав’я.",
-      d2_name: "Капучино з солоним медом",
-      d2_desc: "Густіша пінка, темніший мед і дрібка солі.",
-      d3_name: "Холодний брю з медом",
-      d3_desc: "Довго настоювана кава, розмішана з медом і налита на лід.",
-      d4_name: "Еспресо зі стільником",
-      d4_desc: "Короткий еспресо й невеликий шматочок меду в стільниках поруч.",
-      d5_name: "Фірмова кава",
-      d5_desc: "Суміш дня — просто як фільтр-кава.",
-      story_kicker: "Про нас",
-      story_title: "Вулик і обсмаження",
-      story_p1: "У назві вже весь задум. Спершу мед, бо він старіший і повільніший. Кава поруч, бо ранку часто хочеться обох.",
-      story_p2: "Ми працюємо з медом таким, яким він приходить: різнотрав’я, коли відкриті луки, акація, коли вона світла й прозора, гречка, коли хочеться темнішого. Банки датуємо сезоном і не видаємо їх за щось інше.",
-      story_p3: "Каву обсмажуємо невеликими партіями й фасуємо на тиждень. Одна надійна фірмова суміш, світліше ранкове обсмаження, лот honey process, коли він є, і еспресо для молока.",
-      story_p4: "Якщо вже знаєте, яку банку чи пакет хочете, напишіть нам. Якщо краще постояти біля стійки й вирішити з чашкою в руці — узгодьте час візиту. І так, і так має бути без поспіху.",
+      cup_lede: "Короткий список, який наливаємо, коли стійка відчинена. Напишіть в Instagram, щоб узгодити час — тут немає відкритої адреси.",
+      d_latte: "Медове лате",
+      d_latte_d: "Еспресо, підігріте молоко і ложка меду різнотрав’я.",
+      d_cap: "Солоний медовий капучино",
+      d_cap_d: "Щільніша пінка, темніший мед і дрібка солі.",
+      d_cold: "Медовий колд брю",
+      d_cold_d: "Довго настояна кава, розмішана з медом і налита на лід.",
+      d_comb: "Еспресо і стільники",
+      d_comb_d: "Короткий еспресо з невеликим шматочком стільників поруч.",
+      d_pour: "Домашня порція",
+      d_pour_d: "Суміш дня — проста фільтр-кава.",
+      story_kicker: "Наша історія",
+      story_title: "Повільно зроблене, щиро подароване.",
+      story_p1: "Honey n Coffee з’явилася з простої думки: ранку часто хочеться і того, і того. Трохи золота на скибці хліба — і чашка, яка гріє руки.",
+      story_p2: "Мед приходить так, як дозволяє сезон — різнотрав’я, коли він ясний, акація, коли світла й прозора, гречка, коли хочеться темнішої банки. Пробуємо ложкою, не кваплячись, і підписуємо банки за сезоном.",
+      story_p3: "Каву обсмажуємо невеликими партіями й фасуємо на тиждень. Одна домашня суміш, на яку можна спертися, світліше ранкове обсмаження і еспресо до молока. Коли є лот, оброблений «хані-процес», залишаємо його для тих, хто любить трохи фруктовості в чашці.",
+      story_p4: "Якщо вже знаєте, що хочете, просто напишіть. Якщо краще вирішити з чашкою в руці — узгодьте час візиту. І так, і так має бути відчуття, що про вас подбали.",
+      faq_kicker: "Запитання",
+      faq_title: "Те, про що нас часто питають.",
+      faq1_q: "Як замовити?",
+      faq1_a: "Додайте, що хочете, до списку на цій сторінці й надішліть його нам в Instagram — або просто напишіть @honeyncoffee. Ми відповімо, що є, як оплатити і як забрати.",
+      faq2_q: "Чи можна завітати на каву?",
+      faq2_a: "Так. Напишіть, щоб узгодити час. Тут немає відкритої адреси — щоб візит залишався неквапливим і за домовленістю.",
+      faq3_q: "Чи доставляєте?",
+      faq3_a: "Скажіть, де ви, і ми чесно скажемо, що можемо. Іноді надішлемо скриньку, іноді зручніше забрати самим. Краще так, ніж обіцяти те, чого не втримаємо.",
+      faq4_q: "Що в подарункових скриньках?",
+      faq4_a: "У «Ранковій скриньці» — банка меду різнотрав’я і 250 г ранкового обсмаження. У «Вулику і обсмаженні» — два меди, світлий і темний, і пакет домашньої суміші. Якщо потрібна записка всередині — просто скажіть.",
       order_kicker: "Як замовити",
       order_title: "Напишіть нам.",
-      order_lede: "Замовлення приймаємо в Instagram. Напишіть, що хочете — банку, пакет, подарункову скриньку чи час завітати на каву — і скільки. Ми відповімо, що є, як оплатити і як забрати. На цій сторінці немає анкети й немає телефона, біля якого доводиться чекати.",
+      order_lede: "Зберіть список із комори або просто напишіть. Скажіть, що хочете — банку, пакет, подарункову скриньку чи час завітати на каву. Ми відповімо. На цій сторінці немає анкети й немає телефона, біля якого доводиться чекати.",
       ig: "Написати @honeyncoffee",
       footer_tag: "Мед, кава і короткий список чашок.",
-      credits: "Фотографії з Unsplash і Pexels, зокрема роботи Романа Одинцова, Катерини Белінської та Михайла Капарчука.",
-      copy: "Honey n Coffee"
+      credits: "Фотографії з Pexels, зокрема роботи Адоньї Габора, Романа Одинцова, Катерини Белінської, Михайла Капарчука, Олега Коржа, Антоні Шкраби та Ебру Доган.",
+      add: "Додати",
+      added: "Додано",
+      cart_title: "Ваше замовлення",
+      cart_close: "Закрити",
+      cart_empty: "Список порожній. Додайте банку, пакет або скриньку з комори.",
+      cart_total: "Разом",
+      cart_hint: "Скопіюйте повідомлення і надішліть його нам в Instagram. Ми підтвердимо, що є.",
+      cart_copy: "Скопіювати текст",
+      cart_copied: "Скопійовано",
+      cart_ig: "Відкрити Instagram",
+      remove: "Прибрати",
+      msg_hello: "Доброго дня! Хочу замовити в Honey n Coffee:",
+      msg_thanks: "Дякую!"
     }
   };
 
@@ -142,56 +217,174 @@
   const stored = localStorage.getItem("hnc-lang");
   let lang = stored === "uk" || stored === "en" ? stored : ((navigator.language || "").toLowerCase().startsWith("uk") ? "uk" : "en");
 
+  function dict() { return I18N[lang]; }
+
   function applyLang(next) {
     lang = next;
     localStorage.setItem("hnc-lang", lang);
     html.lang = lang === "uk" ? "uk" : "en";
-    const dict = I18N[lang];
+    const d = dict();
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
-      if (dict[key] != null) el.textContent = dict[key];
+      if (d[key] != null) el.textContent = d[key];
     });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
       const key = el.getAttribute("data-i18n-aria");
-      if (dict[key] != null) el.setAttribute("aria-label", dict[key]);
+      if (d[key] != null) el.setAttribute("aria-label", d[key]);
     });
     document.title = lang === "uk" ? "Honey n Coffee — мед і кава" : "Honey n Coffee";
     document.querySelectorAll(".lang-toggle button").forEach((btn) => {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
     });
+    renderCart();
+    syncAddButtons();
   }
 
   document.querySelectorAll(".lang-toggle button").forEach((btn) => {
     btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
   });
-  applyLang(lang);
 
   const header = document.querySelector(".site-header");
-  const hero = document.querySelector(".hero");
   const menuBtn = document.querySelector(".menu-btn");
-
-  function syncHeader() {
-    const atTop = window.scrollY < 28;
-    header.classList.toggle("is-over-hero", atTop);
-    header.classList.toggle("is-solid", !atTop);
-  }
-  syncHeader();
-  window.addEventListener("scroll", syncHeader, { passive: true });
-  window.addEventListener("resize", syncHeader);
-
   function setMenu(open) {
     header.classList.toggle("is-open", open);
     menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    const dict = I18N[lang];
-    menuBtn.setAttribute("aria-label", open ? dict.close_menu : dict.menu);
-    document.body.style.overflow = open ? "hidden" : "";
+    const d = dict();
+    menuBtn.setAttribute("aria-label", open ? d.close_menu : d.menu);
+    document.body.style.overflow = open || cartEl.classList.contains("is-open") ? "hidden" : "";
   }
   menuBtn.addEventListener("click", () => setMenu(!header.classList.contains("is-open")));
-  header.querySelectorAll(".nav-links a").forEach((a) => {
-    a.addEventListener("click", () => setMenu(false));
-  });
+  header.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+  const cartEl = document.getElementById("cart");
+  const cartBtn = document.querySelector(".cart-btn");
+  const cartClose = document.querySelector(".cart-close");
+  function setCart(open) {
+    cartEl.classList.toggle("is-open", open);
+    cartEl.setAttribute("aria-hidden", open ? "false" : "true");
+    cartBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    document.body.style.overflow = open || header.classList.contains("is-open") ? "hidden" : "";
+  }
+  cartBtn.addEventListener("click", () => setCart(!cartEl.classList.contains("is-open")));
+  cartClose.addEventListener("click", () => setCart(false));
+  cartEl.addEventListener("click", (e) => { if (e.target === cartEl) setCart(false); });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") setMenu(false);
+    if (e.key === "Escape") { setMenu(false); setCart(false); }
+  });
+
+  let cart = {};
+  try {
+    const raw = JSON.parse(localStorage.getItem("hnc-cart") || "{}");
+    if (raw && typeof raw === "object") cart = raw;
+  } catch (e) { cart = {}; }
+
+  function saveCart() { localStorage.setItem("hnc-cart", JSON.stringify(cart)); }
+
+  function productName(sku) {
+    const key = "p_" + sku;
+    return dict()[key] || sku;
+  }
+
+  function cartCount() {
+    return Object.values(cart).reduce((n, q) => n + q, 0);
+  }
+
+  function cartTotal() {
+    return Object.entries(cart).reduce((sum, [sku, q]) => sum + (PRODUCTS[sku] ? PRODUCTS[sku].price * q : 0), 0);
+  }
+
+  function money(n) {
+    return "$" + (Number.isInteger(n) ? n : n.toFixed(2));
+  }
+
+  function renderCart() {
+    const d = dict();
+    const list = cartEl.querySelector(".cart-items");
+    const countEl = document.querySelector(".cart-count");
+    const n = cartCount();
+    countEl.textContent = n;
+    countEl.hidden = n === 0;
+    cartEl.classList.toggle("is-filled", n > 0);
+    list.innerHTML = "";
+    Object.entries(cart).forEach(([sku, qty]) => {
+      if (!PRODUCTS[sku] || qty < 1) return;
+      const p = PRODUCTS[sku];
+      const li = document.createElement("li");
+      const unit = p.unit ? " · " + p.unit : "";
+      li.innerHTML =
+        "<div><h3></h3><div class=\"meta\"></div><div class=\"qty\">" +
+        "<button type=\"button\" class=\"minus\" aria-label=\"-\">−</button>" +
+        "<span class=\"q\"></span>" +
+        "<button type=\"button\" class=\"plus\" aria-label=\"+\">+</button>" +
+        "</div></div><div class=\"line\"></div>";
+      li.querySelector("h3").textContent = productName(sku);
+      li.querySelector(".meta").textContent = money(p.price) + unit;
+      li.querySelector(".q").textContent = qty;
+      li.querySelector(".line").textContent = money(p.price * qty);
+      li.querySelector(".minus").addEventListener("click", () => setQty(sku, qty - 1));
+      li.querySelector(".plus").addEventListener("click", () => setQty(sku, qty + 1));
+      list.appendChild(li);
+    });
+    cartEl.querySelector(".cart-sum").textContent = money(cartTotal());
+  }
+
+  function setQty(sku, qty) {
+    if (!PRODUCTS[sku]) return;
+    if (qty < 1) delete cart[sku];
+    else cart[sku] = qty;
+    saveCart();
+    renderCart();
+    syncAddButtons();
+  }
+
+  function addSku(sku) {
+    setQty(sku, (cart[sku] || 0) + 1);
+  }
+
+  function syncAddButtons() {
+    const d = dict();
+    document.querySelectorAll(".add-btn").forEach((btn) => {
+      const sku = btn.getAttribute("data-sku");
+      const on = !!(cart[sku] && cart[sku] > 0);
+      btn.classList.toggle("is-on", on);
+      btn.textContent = on ? d.added + " · " + cart[sku] : d.add;
+    });
+  }
+
+  document.querySelectorAll(".add-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      addSku(btn.getAttribute("data-sku"));
+    });
+  });
+
+  function orderMessage() {
+    const d = dict();
+    const lines = [d.msg_hello, ""];
+    Object.entries(cart).forEach(([sku, qty]) => {
+      if (!PRODUCTS[sku] || qty < 1) return;
+      const unit = PRODUCTS[sku].unit ? " (" + PRODUCTS[sku].unit + ")" : "";
+      lines.push("• " + qty + " × " + productName(sku) + unit);
+    });
+    lines.push("", d.msg_thanks);
+    return lines.join("\n");
+  }
+
+  const copyBtn = document.getElementById("copy-order");
+  copyBtn.addEventListener("click", async () => {
+    const text = orderMessage();
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    const d = dict();
+    copyBtn.textContent = d.cart_copied;
+    setTimeout(() => { copyBtn.textContent = d.cart_copy; }, 1600);
   });
 
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -206,10 +399,7 @@
         }
       });
     }, { threshold: 0.08, rootMargin: "0px 0px -8% 0px" });
-    els.forEach((el) => {
-      el.classList.add("is-waiting");
-      io.observe(el);
-    });
+    els.forEach((el) => { el.classList.add("is-waiting"); io.observe(el); });
     setTimeout(() => {
       els.forEach((el) => {
         if (!el.classList.contains("is-in")) {
@@ -221,4 +411,6 @@
   } else {
     els.forEach((el) => el.classList.add("is-in"));
   }
+
+  applyLang(lang);
 })();

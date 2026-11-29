@@ -4,256 +4,345 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Honey n Coffee</title>
-  <meta name="description" content="Honey n Coffee — small-batch honey and carefully roasted coffee, to take home or to drink slowly.">
+  <meta name="description" content="Honey n Coffee — small-batch honey and carefully roasted coffee, for your table and for someone you love.">
+  <meta name="theme-color" content="#FBF7F0">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="site-header is-over-hero">
+  <header class="site-header">
     <div class="header-inner">
       <a class="wordmark" href="#top">
         <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-          <path fill="currentColor" d="M16 3c.3 0 7.2 8.6 7.2 14.2A7.2 7.2 0 1 1 8.8 17.2C8.8 11.6 15.7 3 16 3z"/>
+          <path fill="currentColor" d="M16 3.2 27 9.4v13.2L16 28.8 5 22.6V9.4L16 3.2z"/>
+          <path fill="var(--ivory)" d="M16 9.2 21.8 12.5v6.8L16 22.6 10.2 19.3v-6.8L16 9.2z"/>
         </svg>
-        Honey<em>n</em>Coffee
+        <span class="wm">Honey <em>n</em> Coffee</span>
       </a>
-      <ul class="nav-links">
-        <li><a href="#pantry" data-i18n="nav_shop">The pantry</a></li>
-        <li><a href="#cup" data-i18n="nav_cup">The cup</a></li>
-        <li><a href="#story" data-i18n="nav_story">Story</a></li>
-        <li><a href="#order" data-i18n="nav_order">Order</a></li>
-      </ul>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#pantry" data-i18n="nav_shop">The pantry</a></li>
+          <li><a href="#gifts" data-i18n="nav_gifts">Gifts</a></li>
+          <li><a href="#cup" data-i18n="nav_cup">The cup</a></li>
+          <li><a href="#story" data-i18n="nav_story">Our story</a></li>
+          <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+          <li><a href="#order" data-i18n="nav_order">Order</a></li>
+          <li class="nav-lang">
+            <div class="lang-toggle" role="group" aria-label="Language">
+              <button type="button" data-lang="en" aria-pressed="true">EN</button>
+              <button type="button" data-lang="uk" aria-pressed="false">УК</button>
+            </div>
+          </li>
+        </ul>
+      </nav>
       <div class="header-actions">
         <div class="lang-toggle" role="group" aria-label="Language">
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" data-lang="uk" aria-pressed="false">УК</button>
         </div>
-        <a class="btn header-cta" href="#order" data-i18n="cta_order">Order</a>
+        <button class="cart-btn" type="button" aria-expanded="false" aria-controls="cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M6 7h15l-1.4 8.2a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.7L5.2 4H3"/>
+            <circle cx="9" cy="20" r="1.2" fill="currentColor" stroke="none"/>
+            <circle cx="18" cy="20" r="1.2" fill="currentColor" stroke="none"/>
+          </svg>
+          <span class="cart-count" hidden>0</span>
+          <span class="sr-only" data-i18n="cart_label">Your order</span>
+        </button>
         <button class="menu-btn" type="button" aria-expanded="false" data-i18n-aria="menu" aria-label="Open menu"><i></i></button>
       </div>
     </div>
   </header>
 
-  <section class="hero" id="top">
-    <img src="images/hero.jpg" srcset="images/hero-1200.jpg 1200w, images/hero.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="A wooden honey dipper dripping golden honey back into an open jar.">
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-copy">
-      <p class="eyebrow" data-i18n="hero_kicker">Honey &amp; coffee</p>
-      <h1 data-i18n="hero_title">Warmth, jarred and poured.</h1>
-      <p class="hero-lead" data-i18n="hero_lead">Small-batch honey and carefully roasted coffee — to take home, or to drink slowly.</p>
-      <div class="hero-actions">
-        <a class="btn" href="#pantry" data-i18n="cta_shop">See the pantry</a>
-        <a class="btn btn-ghost" href="#cup" data-i18n="cta_cup">The cup</a>
-      </div>
-    </div>
-  </section>
-
   <main id="main">
-    <section class="manifesto">
-      <div class="wrap manifesto-grid reveal">
-        <div>
-          <p class="kicker" data-i18n="man_kicker">The idea</p>
-          <p class="pull" data-i18n="man_pull">Two warm things, kept side by side: the sweetness of the comb, and the depth of the roast.</p>
-        </div>
-        <p class="body" data-i18n="man_body">Honey n Coffee is a small shop for people who like both. We jar honey in season, roast coffee in modest lots, and pour a short list of drinks when the counter is open. Nothing here is hurried, and nothing claims to be more than it is.</p>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <svg class="drip" viewBox="0 0 12 18" aria-hidden="true"><path fill="currentColor" d="M6 0C6 0 11 8 11 11.5A5 5 0 1 1 1 11.5C1 8 6 0 6 0z"/></svg>
+          <span data-i18n="hero_kicker">Honey and coffee</span>
+        </p>
+        <h1 data-i18n="hero_title">A jar of honey. A bag of coffee. A slow morning.</h1>
+        <p class="hero-lead" data-i18n="hero_lead">We jar honey in season and roast coffee in small lots — for your table, and for someone you love.</p>
+        <a class="btn" href="#pantry" data-i18n="cta_shop">See the pantry</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/hero.jpg" srcset="images/hero-800.jpg 900w, images/hero.jpg 1260w" sizes="(max-width: 900px) 100vw, 50vw" width="1260" height="931" alt="Sliced country bread on a wooden board with a small jar of honey and a wooden dipper, on a linen cloth.">
+      </figure>
+    </section>
+
+    <section class="benefits" aria-label="Why Honey n Coffee">
+      <div class="wrap benefits-grid">
+        <article class="benefit reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3.2 27 9.4v13.2L16 28.8 5 22.6V9.4L16 3.2zm0 3.8L8.6 11v10L16 25.1 23.4 21V11L16 7z"/></svg>
+          <h2 data-i18n="b1_t">Small-batch</h2>
+          <p data-i18n="b1_d">Honey jarred as it comes in, coffee roasted in modest lots — never more than we can watch over.</p>
+        </article>
+        <article class="benefit reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M11 8h10v16l-5 3-5-3V8z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M11 8c0-3 10-3 10 0"/><path fill="currentColor" d="M13.5 15h5v1.6h-5z"/></svg>
+          <h2 data-i18n="b2_t">In season</h2>
+          <p data-i18n="b2_d">Wildflower, acacia or buckwheat — the jar reflects the meadow, not a formula.</p>
+        </article>
+        <article class="benefit reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M8 14h16v12H8z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M8 14c0-5 16-5 16 0"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M16 10v4"/></svg>
+          <h2 data-i18n="b3_t">Ready to give</h2>
+          <p data-i18n="b3_d">Boxes packed with care, for a birthday, a thank-you, or a quiet morning together.</p>
+        </article>
       </div>
     </section>
 
     <section id="pantry">
       <div class="wrap">
         <p class="kicker reveal" data-i18n="shop_kicker">To take home</p>
-        <h2 class="reveal" data-i18n="shop_title">The pantry</h2>
-        <p class="lede reveal" data-i18n="shop_lede">Jars of honey, bags of coffee, and a couple of boxes meant to be given away. Write to us on Instagram to set an order aside.</p>
-        <div class="pantry-grid">
-          <article class="card feature">
-            <figure>
-              <img src="images/honey-citrus.jpg" alt="A small glass jar of honey with a wooden spoon, beside a cut citrus fruit on a woven mat." width="1200" height="1800" loading="lazy">
-            </figure>
+        <h2 class="section-title reveal" data-i18n="shop_title">The pantry</h2>
+        <p class="lede reveal" data-i18n="shop_lede">Add what you would like to a list, then send it to us on Instagram. We will write back with what we have, and how to collect it.</p>
+
+        <div class="product-grid">
+          <article class="card feature reveal" data-sku="wildflower">
+            <figure><img src="images/honey-citrus.jpg" alt="A glass jar of golden honey with a wooden spoon, beside a cut orange on a woven mat." width="1200" height="1800" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p1_name">Wildflower honey</h3>
-              <p data-i18n="p1_desc">A changing floral jar, gathered in season. Bright at the start, with a long, soft finish. 350 g.</p>
-              <div class="price">$14 <small>350 g</small></div>
+              <h3 data-i18n="p_wildflower">Wildflower honey</h3>
+              <p data-i18n="p_wildflower_d">A changing floral jar, gathered in season. Bright at the start, with a long, soft finish.</p>
+              <div class="card-foot">
+                <div class="price">$14 <small>350 g</small></div>
+                <button class="add-btn" type="button" data-sku="wildflower" data-price="14" data-unit="350 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card">
-            <figure>
-              <img src="images/honey-dark.jpg" alt="A tall jar of golden honey in low light, with a blossom and a small citrus fruit beside it." width="1200" height="1800" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="acacia">
+            <figure><img src="images/honey-glow.jpg" alt="Looking into an open jar of clear, luminous golden honey." width="1400" height="933" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p2_name">Acacia honey</h3>
-              <p data-i18n="p2_desc">Pale, mild, and slow to crystallize. The one we reach for in a cup of tea, or over fruit. 350 g.</p>
-              <div class="price">$16 <small>350 g</small></div>
+              <h3 data-i18n="p_acacia">Acacia honey</h3>
+              <p data-i18n="p_acacia_d">Pale, mild, and slow to crystallize. The one we reach for in a cup of tea, or over fruit.</p>
+              <div class="card-foot">
+                <div class="price">$16 <small>350 g</small></div>
+                <button class="add-btn" type="button" data-sku="acacia" data-price="16" data-unit="350 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card">
-            <figure>
-              <img src="images/honey-spoon.jpg" alt="A silver spoon resting in an open jar of dark honey, seen from above on a woven placemat." width="1400" height="933" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="buckwheat">
+            <figure><img src="images/honey-spoon.jpg" alt="A silver spoon resting in an open jar of darker honey, seen from above." width="1400" height="933" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p3_name">Buckwheat honey</h3>
-              <p data-i18n="p3_desc">Dark, mineral, and a little malty. For toast, for baking, or for anyone who likes a deeper jar. 350 g.</p>
-              <div class="price">$15 <small>350 g</small></div>
+              <h3 data-i18n="p_buckwheat">Buckwheat honey</h3>
+              <p data-i18n="p_buckwheat_d">Dark, mineral, and a little malty. For toast, for baking, or for anyone who likes a deeper jar.</p>
+              <div class="card-foot">
+                <div class="price">$15 <small>350 g</small></div>
+                <button class="add-btn" type="button" data-sku="buckwheat" data-price="15" data-unit="350 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card landscape feature">
-            <figure>
-              <img src="images/honeycomb.jpg" alt="Looking down into a jar filled with pieces of fresh honeycomb in golden honey." width="1400" height="933" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="comb">
+            <figure><img src="images/honeycomb.jpg" alt="Looking down into a jar filled with pieces of fresh honeycomb in golden honey." width="1400" height="933" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p4_name">Comb honey</h3>
-              <p data-i18n="p4_desc">A piece of the hive itself, set in the jar. Tear, spread, or eat as it is. About 250 g.</p>
-              <div class="price">$18 <small>250 g</small></div>
+              <h3 data-i18n="p_comb">Comb honey</h3>
+              <p data-i18n="p_comb_d">A piece of the hive itself, set in the jar. Tear, spread, or eat as it is.</p>
+              <div class="card-foot">
+                <div class="price">$18 <small>250 g</small></div>
+                <button class="add-btn" type="button" data-sku="comb" data-price="18" data-unit="250 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/boards.jpg" alt="Coffee beans, ground coffee, a portafilter and a cup of latte art arranged on wooden boards." width="1600" height="1067" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="house">
+            <figure><img src="images/pour-table.jpg" alt="Coffee being poured from a glass carafe into a mug, with beans on the table." width="1400" height="933" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p5_name">House blend</h3>
-              <p data-i18n="p5_desc">Our everyday roast: chocolate, a little dried fruit, and a clean finish. 250 g, whole bean or ground.</p>
-              <div class="price">$16 <small>250 g</small></div>
+              <h3 data-i18n="p_house">House blend</h3>
+              <p data-i18n="p_house_d">Our everyday roast: chocolate, a little dried fruit, and a clean finish. Whole bean or ground.</p>
+              <div class="card-foot">
+                <div class="price">$16 <small>250 g</small></div>
+                <button class="add-btn" type="button" data-sku="house" data-price="16" data-unit="250 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/portafilter.jpg" alt="Three espresso portafilters side by side, holding latte art, ground coffee, and whole beans." width="1200" height="1800" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="morning">
+            <figure><img src="images/sunlit-cup.jpg" alt="A floral porcelain cup of coffee in warm sunlight." width="1400" height="933" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p6_name">Morning roast</h3>
-              <p data-i18n="p6_desc">Lighter in the cup, with honeyed citrus and a gentle acidity. Made for a quiet first pour. 250 g.</p>
-              <div class="price">$16 <small>250 g</small></div>
+              <h3 data-i18n="p_morning">Morning roast</h3>
+              <p data-i18n="p_morning_d">Lighter in the cup, with honeyed citrus and a gentle acidity. Made for a quiet first pour.</p>
+              <div class="card-foot">
+                <div class="price">$16 <small>250 g</small></div>
+                <button class="add-btn" type="button" data-sku="morning" data-price="16" data-unit="250 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/beans.jpg" alt="A close surface of roasted coffee beans." width="1573" height="1200" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="process">
+            <figure><img src="images/honey-dipper.jpg" alt="A wooden honey dipper resting in a jar of bright golden honey." width="1333" height="2000" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p7_name">Honey process</h3>
-              <p data-i18n="p7_desc">A coffee dried with some of the fruit still on the bean — not honey in the bag, but a related sweetness. 250 g.</p>
-              <div class="price">$18 <small>250 g</small></div>
+              <h3 data-i18n="p_process">Honey process</h3>
+              <p data-i18n="p_process_d">A coffee dried with some of the fruit still on the bean — not honey in the bag, but a related sweetness.</p>
+              <div class="card-foot">
+                <div class="price">$18 <small>250 g</small></div>
+                <button class="add-btn" type="button" data-sku="process" data-price="18" data-unit="250 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/roast.jpg" alt="Coffee beans turning in a small roaster." width="1400" height="933" loading="lazy">
-            </figure>
+          <article class="card reveal" data-sku="espresso">
+            <figure><img src="images/portafilter.jpg" alt="Espresso portafilters holding latte art, ground coffee, and whole beans." width="1200" height="1800" loading="lazy"></figure>
             <div class="card-body">
-              <h3 data-i18n="p8_name">Evening espresso</h3>
-              <p data-i18n="p8_desc">A deeper roast for milk and for the end of the day. Cocoa, brown sugar, a low hum. 250 g.</p>
-              <div class="price">$17 <small>250 g</small></div>
-            </div>
-          </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/honey-gifts.jpg" alt="Jars of honey with nuts, set outdoors beside slabs of fresh honeycomb." width="1200" height="1600" loading="lazy">
-            </figure>
-            <div class="card-body">
-              <h3 data-i18n="p9_name">The Morning Box</h3>
-              <p data-i18n="p9_desc">One jar of wildflower honey and a 250 g bag of the morning roast, packed together.</p>
-              <div class="price">$32</div>
-            </div>
-          </article>
-          <article class="card wide">
-            <figure>
-              <img src="images/pour-table.jpg" alt="Coffee being poured from a glass carafe into a mug, with beans and a small ceramic bowl on the table." width="1600" height="1067" loading="lazy">
-            </figure>
-            <div class="card-body">
-              <h3 data-i18n="p10_name">Hive &amp; Roast</h3>
-              <p data-i18n="p10_desc">Two honeys — one light, one dark — and a bag of the house blend. A gift that needs no explanation.</p>
-              <div class="price">$46</div>
+              <h3 data-i18n="p_espresso">Evening espresso</h3>
+              <p data-i18n="p_espresso_d">A deeper roast for milk and for the end of the day. Cocoa, brown sugar, a low hum.</p>
+              <div class="card-foot">
+                <div class="price">$17 <small>250 g</small></div>
+                <button class="add-btn" type="button" data-sku="espresso" data-price="17" data-unit="250 g" data-i18n="add">Add to order</button>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="cup-section" id="cup">
+    <section id="gifts" class="gifts-section">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="gifts_kicker">To give</p>
+        <h2 class="section-title reveal" data-i18n="gifts_title">Gift boxes</h2>
+        <p class="lede reveal" data-i18n="gifts_lede">Two boxes we pack by hand. Tell us if it is a gift — we will wrap it so it feels like one.</p>
+        <div class="gift-grid">
+          <article class="card gift reveal" data-sku="morningbox">
+            <figure><img src="images/jars-gift.jpg" alt="Two small jars, one amber honey and one creamy honey, on a pale wooden tray with a dipper." width="1400" height="933" loading="lazy"></figure>
+            <div class="card-body">
+              <h3 data-i18n="p_morningbox">The Morning Box</h3>
+              <p data-i18n="p_morningbox_d">One jar of wildflower honey and a 250 g bag of the morning roast, packed together.</p>
+              <div class="card-foot">
+                <div class="price">$32</div>
+                <button class="add-btn" type="button" data-sku="morningbox" data-price="32" data-unit="" data-i18n="add">Add to order</button>
+              </div>
+            </div>
+          </article>
+          <article class="card gift reveal" data-sku="hive">
+            <figure><img src="images/honey-gifts.jpg" alt="Jars of honey with nuts, set outdoors beside slabs of fresh honeycomb." width="1200" height="1600" loading="lazy"></figure>
+            <div class="card-body">
+              <h3 data-i18n="p_hive">Hive &amp; Roast</h3>
+              <p data-i18n="p_hive_d">Two honeys — one light, one dark — and a bag of the house blend. A gift that needs no explanation.</p>
+              <div class="card-foot">
+                <div class="price">$46</div>
+                <button class="add-btn" type="button" data-sku="hive" data-price="46" data-unit="" data-i18n="add">Add to order</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="use-band">
+      <div class="wrap use-grid">
+        <figure class="reveal">
+          <img src="images/fig-toast.jpg" alt="Three slices of toast with figs, cheese and walnuts, and a small bowl of honey with a gold dipper, on a white board." width="1400" height="917" loading="lazy">
+        </figure>
+        <div class="use-copy reveal">
+          <p class="kicker" data-i18n="use_kicker">At the table</p>
+          <h2 class="section-title" data-i18n="use_title">On bread, in a cup, over fruit.</h2>
+          <p data-i18n="use_body">A spoon of wildflower honey on warm toast. A darker jar stirred into evening coffee. Comb, torn and eaten as it is. There is no single right way — only a slow one.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cup" class="cup-section">
       <div class="wrap">
         <p class="kicker reveal" data-i18n="cup_kicker">To drink</p>
-        <h2 class="reveal" data-i18n="cup_title">The cup</h2>
+        <h2 class="section-title reveal" data-i18n="cup_title">The cup</h2>
         <p class="lede reveal" data-i18n="cup_lede">A short list we pour when the counter is open. Ask on Instagram for a time to come by — we do not keep a public street listing here.</p>
         <div class="cup-grid">
-          <figure class="cup-photo">
-            <img src="images/latte-pour.jpg" alt="Milk being poured into a cup, finishing a leaf of latte art." width="1400" height="935" loading="lazy">
+          <figure class="cup-photo reveal">
+            <img src="images/honey-coffee.jpg" alt="A glass honey dipper pouring a thin stream of honey into a small white coffee cup." width="1332" height="2000" loading="lazy">
           </figure>
           <ul class="menu">
             <li>
-              <h3 data-i18n="d1_name">Honey latte</h3>
+              <h3 data-i18n="d_latte">Honey latte</h3>
               <div class="price">$5</div>
-              <p class="desc" data-i18n="d1_desc">Espresso, steamed milk, and a spoon of wildflower honey.</p>
+              <p class="desc" data-i18n="d_latte_d">Espresso, steamed milk, and a spoon of wildflower honey.</p>
             </li>
             <li>
-              <h3 data-i18n="d2_name">Salted honey cappuccino</h3>
+              <h3 data-i18n="d_cap">Salted honey cappuccino</h3>
               <div class="price">$5.50</div>
-              <p class="desc" data-i18n="d2_desc">A firmer foam, a darker honey, and a pinch of salt.</p>
+              <p class="desc" data-i18n="d_cap_d">A firmer foam, a darker honey, and a pinch of salt.</p>
             </li>
             <li>
-              <h3 data-i18n="d3_name">Honey cold brew</h3>
+              <h3 data-i18n="d_cold">Honey cold brew</h3>
               <div class="price">$5</div>
-              <p class="desc" data-i18n="d3_desc">Long-steeped coffee, stirred with honey and poured over ice.</p>
+              <p class="desc" data-i18n="d_cold_d">Long-steeped coffee, stirred with honey and poured over ice.</p>
             </li>
             <li>
-              <h3 data-i18n="d4_name">Espresso and comb</h3>
+              <h3 data-i18n="d_comb">Espresso and comb</h3>
               <div class="price">$6</div>
-              <p class="desc" data-i18n="d4_desc">A short espresso with a small piece of comb honey on the side.</p>
+              <p class="desc" data-i18n="d_comb_d">A short espresso with a small piece of comb honey on the side.</p>
             </li>
             <li>
-              <h3 data-i18n="d5_name">The house pour</h3>
+              <h3 data-i18n="d_pour">The house pour</h3>
               <div class="price">$4</div>
-              <p class="desc" data-i18n="d5_desc">The blend of the day, as a simple filter coffee.</p>
+              <p class="desc" data-i18n="d_pour_d">The blend of the day, as a simple filter coffee.</p>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="story">
+    <section id="story" class="story-section">
       <div class="wrap">
-        <div class="story-block reveal">
-          <figure>
-            <img src="images/cups-circle.jpg" alt="Eight ceramic cups of coffee arranged in a circle on a round wooden board." width="1200" height="1800" loading="lazy">
-          </figure>
-          <div class="story-copy">
-            <p class="kicker" data-i18n="story_kicker">About us</p>
-            <h2 data-i18n="story_title">Hive and roast</h2>
-            <p data-i18n="story_p1">The name is the whole idea. Honey first, because it is older, and slower. Coffee beside it, because a morning often wants both.</p>
-            <p data-i18n="story_p2">We work with honey as it comes in — wildflower when the meadows are open, acacia when it is pale and clear, buckwheat when we want something darker. The jars are dated by the season, not dressed up as something they are not.</p>
-          </div>
+        <div class="story-head reveal">
+          <p class="kicker" data-i18n="story_kicker">Our story</p>
+          <h2 class="section-title" data-i18n="story_title">Made slowly, given warmly.</h2>
         </div>
-        <div class="story-block reverse reveal">
-          <figure>
-            <img src="images/iced.jpg" alt="A tall glass of iced coffee, with milk blooming through the dark brew." width="1400" height="935" loading="lazy">
+        <div class="story-grid">
+          <figure class="reveal">
+            <img src="images/story-table.jpg" alt="A sunlit table with a cup of coffee, a small dish of biscuits, a glass of water, and a basket of ivy by the window." width="1333" height="2000" loading="lazy">
           </figure>
-          <div class="story-copy">
-            <p data-i18n="story_p3">The coffee is roasted in small lots and bagged for the week. One house blend you can rely on, a lighter morning roast, a honey-processed lot when we have it, and an espresso for milk.</p>
-            <p data-i18n="story_p4">If you already know which jar or bag you want, write to us. If you would rather stand at the counter and decide with a cup in your hand, ask for a time. Either way, it should feel unhurried.</p>
+          <div class="story-copy reveal">
+            <p data-i18n="story_p1">We started Honey n Coffee for a simple reason: a morning often wants both. Something gold on a slice of bread, and a cup that warms your hands.</p>
+            <p data-i18n="story_p2">The honey comes in as the meadows allow — wildflower when it is bright, acacia when it is pale and clear, buckwheat when we want a darker jar. We taste it with a spoon, slowly, and we date the jars by the season.</p>
+            <p data-i18n="story_p3">The coffee is roasted in small lots and bagged for the week. One house blend you can rely on, a lighter morning roast, and an espresso for milk. When we have a honey-processed lot, we keep it for people who like a little fruit in the cup.</p>
+            <p data-i18n="story_p4">If you already know what you want, write to us. If you would rather decide with a cup in your hand, ask for a time to come by. Either way, you should feel looked after.</p>
           </div>
+          <figure class="story-wide reveal">
+            <img src="images/comb-drip.jpg" alt="A piece of honeycomb in the light, with a single drop of honey falling from it." width="920" height="1600" loading="lazy">
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="order" id="order">
-      <div class="wrap reveal">
-        <p class="kicker" data-i18n="order_kicker">How to order</p>
-        <h2 data-i18n="order_title">Send a message.</h2>
-        <p class="lede" data-i18n="order_lede">We take orders on Instagram. Tell us what you would like — a jar, a bag, a gift box, or a time to come in for a cup — and how many. We will write back with what we have, how to pay, and how to collect. There is no form on this page, and no phone number to keep you waiting on.</p>
-        <div class="order-box">
-          <a class="btn ig" href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">
-            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
-              <rect x="3" y="3" width="18" height="18" rx="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
-            </svg>
-            <span data-i18n="ig">Message @honeyncoffee</span>
-          </a>
+    <section id="faq" class="faq-section">
+      <div class="wrap faq-wrap">
+        <p class="kicker reveal" data-i18n="faq_kicker">Questions</p>
+        <h2 class="section-title reveal" data-i18n="faq_title">A few things people ask.</h2>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary data-i18n="faq1_q">How do I order?</summary>
+            <p data-i18n="faq1_a">Add what you would like to the list on this page, then send it to us on Instagram — or simply write to @honeyncoffee and tell us. We will reply with what we have, how to pay, and how to collect.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq2_q">Can I come in for a cup?</summary>
+            <p data-i18n="faq2_a">Yes. Ask us for a time. We do not publish a street address here, so that a visit can stay unhurried and by arrangement.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq3_q">Do you deliver?</summary>
+            <p data-i18n="faq3_a">Tell us where you are, and we will say what we can do. Sometimes we can send a box; sometimes it is easier to collect. We would rather be honest than promise a service we cannot keep.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq4_q">What is in the gift boxes?</summary>
+            <p data-i18n="faq4_a">The Morning Box holds a jar of wildflower honey and a 250 g bag of the morning roast. Hive &amp; Roast holds two honeys — one light, one dark — and a bag of the house blend. If you would like a note slipped in, just say so.</p>
+          </details>
         </div>
+      </div>
+    </section>
+
+    <section id="order" class="order-section">
+      <div class="wrap order-grid">
+        <div class="order-copy reveal">
+          <p class="kicker" data-i18n="order_kicker">How to order</p>
+          <h2 class="section-title" data-i18n="order_title">Send us a message.</h2>
+          <p class="lede" data-i18n="order_lede">Build a list from the pantry, or just write. Tell us what you would like — a jar, a bag, a gift box, or a time to come in for a cup. We will write back. There is no form on this page, and no phone number to keep you waiting on.</p>
+          <div class="order-actions">
+            <a class="btn ig" href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+              <span data-i18n="ig">Message @honeyncoffee</span>
+            </a>
+          </div>
+        </div>
+        <figure class="order-photo reveal">
+          <img src="images/comb-macro.jpg" alt="Close-up of a golden honeycomb, cells filled with honey." width="1400" height="1006" loading="lazy">
+        </figure>
       </div>
     </section>
   </main>
@@ -262,27 +351,48 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <p class="footer-brand">Honey<em> n </em>Coffee</p>
+          <p class="footer-brand">Honey <em>n</em> Coffee</p>
           <p data-i18n="footer_tag">Honey, coffee, and a short list of cups.</p>
         </div>
         <div>
           <p>
             <a href="#pantry" data-i18n="nav_shop">The pantry</a><br>
+            <a href="#gifts" data-i18n="nav_gifts">Gifts</a><br>
             <a href="#cup" data-i18n="nav_cup">The cup</a><br>
-            <a href="#story" data-i18n="nav_story">Story</a><br>
-            <a href="#order" data-i18n="nav_order">Order</a>
+            <a href="#story" data-i18n="nav_story">Our story</a>
           </p>
         </div>
         <div>
-          <p><a href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">Instagram</a></p>
+          <p>
+            <a href="#faq" data-i18n="nav_faq">FAQ</a><br>
+            <a href="#order" data-i18n="nav_order">Order</a><br>
+            <a href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">Instagram</a>
+          </p>
         </div>
       </div>
       <div class="legal">
-        <span data-i18n="copy">Honey n Coffee</span>
-        <span data-i18n="credits">Photographs from Unsplash and Pexels, including work by Roman Odintsov, Ekaterina Belinskaya, and Mykhailo Kaparchuk.</span>
+        <span>Honey n Coffee</span>
+        <span data-i18n="credits">Photographs from Pexels, including work by Adonyi Gábor, Roman Odintsov, Ekaterina Belinskaya, Mykhailo Kaparchuk, Oleh Korzh, Antoni Shkraba and Ebru Doğan.</span>
       </div>
     </div>
   </footer>
+
+  <aside id="cart" class="cart" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-labelledby="cart-title">
+      <div class="cart-head">
+        <h2 id="cart-title" data-i18n="cart_title">Your order</h2>
+        <button class="cart-close" type="button" data-i18n-aria="cart_close" aria-label="Close">&times;</button>
+      </div>
+      <ul class="cart-items"></ul>
+      <p class="cart-empty" data-i18n="cart_empty">Your list is empty. Add a jar, a bag, or a box from the pantry.</p>
+      <div class="cart-total"><span data-i18n="cart_total">Total</span> <strong class="cart-sum">$0</strong></div>
+      <p class="cart-hint" data-i18n="cart_hint">Copy the message, then send it to us on Instagram. We will confirm what we have.</p>
+      <div class="cart-actions">
+        <button class="btn btn-line" type="button" id="copy-order" data-i18n="cart_copy">Copy message</button>
+        <a class="btn" href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank" data-i18n="cart_ig">Open Instagram</a>
+      </div>
+    </div>
+  </aside>
 
   <script src="app.js" defer></script>
 </body>
