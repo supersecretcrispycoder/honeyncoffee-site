@@ -1,0 +1,4 @@
+images/src/
+download-log.json
+*.log
+.DS_Store
