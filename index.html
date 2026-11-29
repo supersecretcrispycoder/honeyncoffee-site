@@ -3,344 +3,256 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Honey n Coffee — photography demo</title>
-  <meta name="description" content="Demo photography website for Honey n Coffee, a studio for Natalia. Placeholder photographs only.">
-  <meta name="robots" content="noindex, nofollow">
+  <title>Honey n Coffee</title>
+  <meta name="description" content="Honey n Coffee — small-batch honey and carefully roasted coffee, to take home or to drink slowly.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-  <div class="site-head">
-  <div class="demo-banner"><strong>DEMO.</strong> <span data-i18n="demo">This is a demo website. The photographs are free-license stock placeholders, not Natalia’s work. Prices are sample figures for layout only.</span></div>
 
-  <header class="nav">
-    <div class="nav-inner">
-      <a class="brand" href="#top">Honey <em>n</em> Coffee</a>
-      <button class="menu-btn" type="button" aria-expanded="false" data-i18n-aria="menu" aria-label="Open menu"><span></span></button>
+  <header class="site-header is-over-hero">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="currentColor" d="M16 3c.3 0 7.2 8.6 7.2 14.2A7.2 7.2 0 1 1 8.8 17.2C8.8 11.6 15.7 3 16 3z"/>
+        </svg>
+        Honey<em>n</em>Coffee
+      </a>
       <ul class="nav-links">
-        <li><a href="#work" data-i18n="nav_work">Work</a></li>
-        <li><a href="#about" data-i18n="nav_about">About</a></li>
-        <li><a href="#packages" data-i18n="nav_packages">Packages</a></li>
-        <li><a href="#mini" data-i18n="nav_mini">Mini sessions</a></li>
-        <li><a href="#words" data-i18n="nav_words">Kind words</a></li>
-        <li><a href="#book" data-i18n="nav_book">Book</a></li>
-        <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+        <li><a href="#pantry" data-i18n="nav_shop">The pantry</a></li>
+        <li><a href="#cup" data-i18n="nav_cup">The cup</a></li>
+        <li><a href="#story" data-i18n="nav_story">Story</a></li>
+        <li><a href="#order" data-i18n="nav_order">Order</a></li>
       </ul>
-      <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="uk" aria-pressed="false">УК</button>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="uk" aria-pressed="false">УК</button>
+        </div>
+        <a class="btn header-cta" href="#order" data-i18n="cta_order">Order</a>
+        <button class="menu-btn" type="button" aria-expanded="false" data-i18n-aria="menu" aria-label="Open menu"><i></i></button>
       </div>
     </div>
   </header>
-  </div>
 
   <section class="hero" id="top">
-    <img src="images/hero.jpg" srcset="images/hero-1200.jpg 1200w, images/hero.jpg 1800w" sizes="100vw" alt="Placeholder: a family standing together on a beach at sunset. Stock photograph, not Natalia’s work." width="1800" height="1200">
-    <div class="hero-overlay" aria-hidden="true"></div>
-    <div class="hero-content">
-      <p class="eyebrow" data-i18n="hero_kicker">Portrait, couple, family and lifestyle photography</p>
-      <h1>Honey <em>n</em> Coffee</h1>
-      <p class="hero-lead" data-i18n="hero_lead">Warm light. Real moments.</p>
+    <img src="images/hero.jpg" srcset="images/hero-1200.jpg 1200w, images/hero.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="A wooden honey dipper dripping golden honey back into an open jar.">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow" data-i18n="hero_kicker">Honey &amp; coffee</p>
+      <h1 data-i18n="hero_title">Warmth, jarred and poured.</h1>
+      <p class="hero-lead" data-i18n="hero_lead">Small-batch honey and carefully roasted coffee — to take home, or to drink slowly.</p>
       <div class="hero-actions">
-        <a class="btn" href="#work" data-i18n="cta_work">See the work</a>
-        <a class="btn btn-ghost" href="#book" data-i18n="cta_book">Book a session</a>
+        <a class="btn" href="#pantry" data-i18n="cta_shop">See the pantry</a>
+        <a class="btn btn-ghost" href="#cup" data-i18n="cta_cup">The cup</a>
       </div>
     </div>
   </section>
 
   <main id="main">
-    <section id="work">
-      <div class="wrap">
-        <p class="section-kicker" data-i18n="work_kicker">Portfolio</p>
-        <h2 data-i18n="work_title">Selected work</h2>
-        <p class="lede" data-i18n="work_lede">A stand-in gallery so you can see how the site will feel. Every image below is a placeholder and will be replaced with Natalia’s photographs.</p>
-        <div class="filters" role="tablist">
-          <button type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
-          <button type="button" data-filter="portraits" aria-pressed="false" data-i18n="filter_portraits">Portraits</button>
-          <button type="button" data-filter="couples" aria-pressed="false" data-i18n="filter_couples">Couples</button>
-          <button type="button" data-filter="family" aria-pressed="false" data-i18n="filter_family">Family</button>
-          <button type="button" data-filter="lifestyle" aria-pressed="false" data-i18n="filter_lifestyle">Lifestyle</button>
-        </div>
-        <div class="gallery">
-          <figure data-cat="portraits" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/portrait-1.jpg" alt="Placeholder portrait of a woman in warm evening light. Stock photograph, not Natalia’s work." width="1400" height="2098" loading="lazy">
-            <figcaption data-i18n="filter_portraits">Portraits</figcaption>
-          </figure>
-          <figure data-cat="couples" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/couple-2.jpg" alt="Placeholder photograph of a couple in wedding clothes with a bouquet in backlight. Stock photograph, not Natalia’s work." width="1400" height="933" loading="lazy">
-            <figcaption data-i18n="filter_couples">Couples</figcaption>
-          </figure>
-          <figure data-cat="family" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/family-bike.jpg" alt="Placeholder photograph of parents helping a child ride a bicycle. Stock photograph, not Natalia’s work." width="1400" height="1107" loading="lazy">
-            <figcaption data-i18n="filter_family">Family</figcaption>
-          </figure>
-          <figure data-cat="lifestyle" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/life-smile.jpg" alt="Placeholder lifestyle portrait of a woman laughing. Stock photograph, not Natalia’s work." width="1400" height="2100" loading="lazy">
-            <figcaption data-i18n="filter_lifestyle">Lifestyle</figcaption>
-          </figure>
-          <figure data-cat="portraits" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/portrait-2.jpg" alt="Placeholder studio portrait of a woman against a pink background. Stock photograph, not Natalia’s work." width="1400" height="1750" loading="lazy">
-            <figcaption data-i18n="filter_portraits">Portraits</figcaption>
-          </figure>
-          <figure data-cat="couples" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/couple-barn.jpg" alt="Placeholder photograph of a couple under string lights at a wedding. Stock photograph, not Natalia’s work." width="1400" height="2100" loading="lazy">
-            <figcaption data-i18n="filter_couples">Couples</figcaption>
-          </figure>
-          <figure data-cat="family" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/family-baby.jpg" alt="Placeholder photograph of a baby lying on a soft rug. Stock photograph, not Natalia’s work." width="1400" height="2100" loading="lazy">
-            <figcaption data-i18n="filter_family">Family</figcaption>
-          </figure>
-          <figure data-cat="lifestyle" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/life-coffee.jpg" alt="Placeholder photograph of three hands toasting with coffee cups. Stock photograph, not Natalia’s work." width="1400" height="933" loading="lazy">
-            <figcaption data-i18n="filter_lifestyle">Lifestyle</figcaption>
-          </figure>
-          <figure data-cat="couples" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/couple-3.jpg" alt="Placeholder photograph of a couple on a pebble beach in wedding clothes. Stock photograph, not Natalia’s work." width="1400" height="2100" loading="lazy">
-            <figcaption data-i18n="filter_couples">Couples</figcaption>
-          </figure>
-          <figure data-cat="portraits" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/portrait-5.jpg" alt="Placeholder outdoor portrait of a smiling woman in late light. Stock photograph, not Natalia’s work." width="1400" height="933" loading="lazy">
-            <figcaption data-i18n="filter_portraits">Portraits</figcaption>
-          </figure>
-          <figure data-cat="family" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/family-kitchen.jpg" alt="Placeholder photograph of a family preparing food together in a kitchen. Stock photograph, not Natalia’s work." width="1400" height="935" loading="lazy">
-            <figcaption data-i18n="filter_family">Family</figcaption>
-          </figure>
-          <figure data-cat="lifestyle" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/life-bake.jpg" alt="Placeholder photograph of a grandmother and a girl baking together. Stock photograph, not Natalia’s work." width="1400" height="934" loading="lazy">
-            <figcaption data-i18n="filter_lifestyle">Lifestyle</figcaption>
-          </figure>
-          <figure data-cat="couples" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/couple-veil.jpg" alt="Placeholder overhead photograph of a couple lying on grass with a wedding veil and autumn leaves. Stock photograph, not Natalia’s work." width="1400" height="2100" loading="lazy">
-            <figcaption data-i18n="filter_couples">Couples</figcaption>
-          </figure>
-          <figure data-cat="family" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/family-play.jpg" alt="Placeholder photograph of children playing with a ball in a grove of trees. Stock photograph, not Natalia’s work." width="1400" height="969" loading="lazy">
-            <figcaption data-i18n="filter_family">Family</figcaption>
-          </figure>
-          <figure data-cat="portraits" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/portrait-4.jpg" alt="Placeholder winter portrait of a smiling woman in a beanie and scarf. Stock photograph, not Natalia’s work." width="1400" height="933" loading="lazy">
-            <figcaption data-i18n="filter_portraits">Portraits</figcaption>
-          </figure>
-          <figure data-cat="couples" tabindex="0">
-            <span class="ph-tag" data-i18n="ph">Placeholder</span>
-            <img src="images/couple-4.jpg" alt="Placeholder close-up of two hands with wedding rings resting on a bouquet. Stock photograph, not Natalia’s work." width="1400" height="933" loading="lazy">
-            <figcaption data-i18n="filter_couples">Couples</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap about-grid">
-        <figure>
-          <img src="images/about.jpg" alt="Placeholder photograph of three coffee cups raised together. Stock photograph, not a portrait of Natalia, and not her work." width="1200" height="800" loading="lazy">
-          <figcaption class="note" data-i18n="about_caption">Placeholder photograph (coffee, for the name of the studio) — not Natalia’s work.</figcaption>
-        </figure>
-        <div class="about-copy">
-          <p class="section-kicker" data-i18n="about_kicker">About</p>
-          <h2 data-i18n="about_title">A studio named for warmth</h2>
-          <p data-i18n="about_p1">Natalia is at the start of her photography practice. She is drawn to portraits, couples, families, and the quiet, everyday moments in between.</p>
-          <p data-i18n="about_p2">Honey n Coffee is the name of her studio: warm light, unhurried time, and a little sweetness. The photograph on this page is a stand-in, like the rest of the gallery, until her own photographs are ready.</p>
-          <p data-i18n="about_p3">This demo is here so friends and first clients can see the shape of the site. The live version will use her work, her city, and her prices.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="packages">
-      <div class="wrap">
-        <p class="section-kicker" data-i18n="pkg_kicker">Packages</p>
-        <h2 data-i18n="pkg_title">Time together</h2>
-        <p class="lede" data-i18n="pkg_lede">These are sample packages and sample prices in US dollars, for the layout only. Final names, prices, and currency will be set for Natalia’s market.</p>
-        <div class="pkg-grid">
-          <article class="pkg">
-            <p class="sample-label" data-i18n="sample">Sample package</p>
-            <h3 data-i18n="pkg1_name">The Portrait</h3>
-            <p class="price"><span data-i18n="pkg1_price">$250</span><small data-i18n="pkg1_note">sample price</small></p>
-            <ul>
-              <li data-i18n="pkg1_1">60 minutes, one location</li>
-              <li data-i18n="pkg1_2">20 edited photographs</li>
-              <li data-i18n="pkg1_3">Private online gallery</li>
-            </ul>
-            <a class="btn btn-outline" href="#book" data-i18n="book_this">Inquire</a>
-          </article>
-          <article class="pkg featured">
-            <p class="sample-label" data-i18n="sample_featured">Sample · often a first choice</p>
-            <h3 data-i18n="pkg2_name">The Together</h3>
-            <p class="price"><span data-i18n="pkg2_price">$400</span><small data-i18n="pkg2_note">sample price</small></p>
-            <ul>
-              <li data-i18n="pkg2_1">90 minutes, up to two locations</li>
-              <li data-i18n="pkg2_2">40 edited photographs</li>
-              <li data-i18n="pkg2_3">Private online gallery</li>
-            </ul>
-            <a class="btn" href="#book" data-i18n="book_this">Inquire</a>
-          </article>
-          <article class="pkg">
-            <p class="sample-label" data-i18n="sample">Sample package</p>
-            <h3 data-i18n="pkg3_name">The Family</h3>
-            <p class="price"><span data-i18n="pkg3_price">$450</span><small data-i18n="pkg3_note">sample price</small></p>
-            <ul>
-              <li data-i18n="pkg3_1">90 minutes</li>
-              <li data-i18n="pkg3_2">35 edited photographs</li>
-              <li data-i18n="pkg3_3">Private online gallery</li>
-            </ul>
-            <a class="btn btn-outline" href="#book" data-i18n="book_this">Inquire</a>
-          </article>
-        </div>
-        <p class="note" data-i18n="pkg_custom">Custom sessions — events, longer days, or something in between — can be planned by request once booking is open.</p>
-      </div>
-    </section>
-
-    <section class="mini" id="mini">
-      <div class="wrap mini-grid">
+    <section class="manifesto">
+      <div class="wrap manifesto-grid reveal">
         <div>
-          <p class="section-kicker" data-i18n="mini_kicker">Mini sessions</p>
-          <h2 data-i18n="mini_title">Short, seasonal, easy to start</h2>
-          <p class="lede" data-i18n="mini_lede">A mini session is a shorter appointment at a set time of year. It is a simple way to get in front of the camera, and it often leads to a full session later.</p>
-          <ul class="season-list">
+          <p class="kicker" data-i18n="man_kicker">The idea</p>
+          <p class="pull" data-i18n="man_pull">Two warm things, kept side by side: the sweetness of the comb, and the depth of the roast.</p>
+        </div>
+        <p class="body" data-i18n="man_body">Honey n Coffee is a small shop for people who like both. We jar honey in season, roast coffee in modest lots, and pour a short list of drinks when the counter is open. Nothing here is hurried, and nothing claims to be more than it is.</p>
+      </div>
+    </section>
+
+    <section id="pantry">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="shop_kicker">To take home</p>
+        <h2 class="reveal" data-i18n="shop_title">The pantry</h2>
+        <p class="lede reveal" data-i18n="shop_lede">Jars of honey, bags of coffee, and a couple of boxes meant to be given away. Write to us on Instagram to set an order aside.</p>
+        <div class="pantry-grid">
+          <article class="card feature">
+            <figure>
+              <img src="images/honey-citrus.jpg" alt="A small glass jar of honey with a wooden spoon, beside a cut citrus fruit on a woven mat." width="1200" height="1800" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p1_name">Wildflower honey</h3>
+              <p data-i18n="p1_desc">A changing floral jar, gathered in season. Bright at the start, with a long, soft finish. 350 g.</p>
+              <div class="price">$14 <small>350 g</small></div>
+            </div>
+          </article>
+          <article class="card">
+            <figure>
+              <img src="images/honey-dark.jpg" alt="A tall jar of golden honey in low light, with a blossom and a small citrus fruit beside it." width="1200" height="1800" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p2_name">Acacia honey</h3>
+              <p data-i18n="p2_desc">Pale, mild, and slow to crystallize. The one we reach for in a cup of tea, or over fruit. 350 g.</p>
+              <div class="price">$16 <small>350 g</small></div>
+            </div>
+          </article>
+          <article class="card">
+            <figure>
+              <img src="images/honey-spoon.jpg" alt="A silver spoon resting in an open jar of dark honey, seen from above on a woven placemat." width="1400" height="933" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p3_name">Buckwheat honey</h3>
+              <p data-i18n="p3_desc">Dark, mineral, and a little malty. For toast, for baking, or for anyone who likes a deeper jar. 350 g.</p>
+              <div class="price">$15 <small>350 g</small></div>
+            </div>
+          </article>
+          <article class="card landscape feature">
+            <figure>
+              <img src="images/honeycomb.jpg" alt="Looking down into a jar filled with pieces of fresh honeycomb in golden honey." width="1400" height="933" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p4_name">Comb honey</h3>
+              <p data-i18n="p4_desc">A piece of the hive itself, set in the jar. Tear, spread, or eat as it is. About 250 g.</p>
+              <div class="price">$18 <small>250 g</small></div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/boards.jpg" alt="Coffee beans, ground coffee, a portafilter and a cup of latte art arranged on wooden boards." width="1600" height="1067" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p5_name">House blend</h3>
+              <p data-i18n="p5_desc">Our everyday roast: chocolate, a little dried fruit, and a clean finish. 250 g, whole bean or ground.</p>
+              <div class="price">$16 <small>250 g</small></div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/portafilter.jpg" alt="Three espresso portafilters side by side, holding latte art, ground coffee, and whole beans." width="1200" height="1800" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p6_name">Morning roast</h3>
+              <p data-i18n="p6_desc">Lighter in the cup, with honeyed citrus and a gentle acidity. Made for a quiet first pour. 250 g.</p>
+              <div class="price">$16 <small>250 g</small></div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/beans.jpg" alt="A close surface of roasted coffee beans." width="1573" height="1200" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p7_name">Honey process</h3>
+              <p data-i18n="p7_desc">A coffee dried with some of the fruit still on the bean — not honey in the bag, but a related sweetness. 250 g.</p>
+              <div class="price">$18 <small>250 g</small></div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/roast.jpg" alt="Coffee beans turning in a small roaster." width="1400" height="933" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p8_name">Evening espresso</h3>
+              <p data-i18n="p8_desc">A deeper roast for milk and for the end of the day. Cocoa, brown sugar, a low hum. 250 g.</p>
+              <div class="price">$17 <small>250 g</small></div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/honey-gifts.jpg" alt="Jars of honey with nuts, set outdoors beside slabs of fresh honeycomb." width="1200" height="1600" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p9_name">The Morning Box</h3>
+              <p data-i18n="p9_desc">One jar of wildflower honey and a 250 g bag of the morning roast, packed together.</p>
+              <div class="price">$32</div>
+            </div>
+          </article>
+          <article class="card wide">
+            <figure>
+              <img src="images/pour-table.jpg" alt="Coffee being poured from a glass carafe into a mug, with beans and a small ceramic bowl on the table." width="1600" height="1067" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3 data-i18n="p10_name">Hive &amp; Roast</h3>
+              <p data-i18n="p10_desc">Two honeys — one light, one dark — and a bag of the house blend. A gift that needs no explanation.</p>
+              <div class="price">$46</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cup-section" id="cup">
+      <div class="wrap">
+        <p class="kicker reveal" data-i18n="cup_kicker">To drink</p>
+        <h2 class="reveal" data-i18n="cup_title">The cup</h2>
+        <p class="lede reveal" data-i18n="cup_lede">A short list we pour when the counter is open. Ask on Instagram for a time to come by — we do not keep a public street listing here.</p>
+        <div class="cup-grid">
+          <figure class="cup-photo">
+            <img src="images/latte-pour.jpg" alt="Milk being poured into a cup, finishing a leaf of latte art." width="1400" height="935" loading="lazy">
+          </figure>
+          <ul class="menu">
             <li>
-              <strong data-i18n="s1_title">Spring</strong>
-              <span data-i18n="s1_body">Soft outdoor light, blossoms if they are in season, or a quiet park nearby.</span>
+              <h3 data-i18n="d1_name">Honey latte</h3>
+              <div class="price">$5</div>
+              <p class="desc" data-i18n="d1_desc">Espresso, steamed milk, and a spoon of wildflower honey.</p>
             </li>
             <li>
-              <strong data-i18n="s2_title">Back to school</strong>
-              <span data-i18n="s2_body">A short portrait of the kids, or the whole family, before the year gets busy.</span>
+              <h3 data-i18n="d2_name">Salted honey cappuccino</h3>
+              <div class="price">$5.50</div>
+              <p class="desc" data-i18n="d2_desc">A firmer foam, a darker honey, and a pinch of salt.</p>
             </li>
             <li>
-              <strong data-i18n="s3_title">Holidays</strong>
-              <span data-i18n="s3_body">Warm indoor light or early evening outdoors, in time for cards and gifts.</span>
+              <h3 data-i18n="d3_name">Honey cold brew</h3>
+              <div class="price">$5</div>
+              <p class="desc" data-i18n="d3_desc">Long-steeped coffee, stirred with honey and poured over ice.</p>
+            </li>
+            <li>
+              <h3 data-i18n="d4_name">Espresso and comb</h3>
+              <div class="price">$6</div>
+              <p class="desc" data-i18n="d4_desc">A short espresso with a small piece of comb honey on the side.</p>
+            </li>
+            <li>
+              <h3 data-i18n="d5_name">The house pour</h3>
+              <div class="price">$4</div>
+              <p class="desc" data-i18n="d5_desc">The blend of the day, as a simple filter coffee.</p>
             </li>
           </ul>
         </div>
-        <aside class="mini-aside">
-          <p class="sample-label" data-i18n="sample">Sample package</p>
-          <p class="price"><span data-i18n="mini_price">$125</span><small data-i18n="mini_note">sample price</small></p>
-          <p data-i18n="mini_includes">20 minutes, one simple setting, 8–10 edited photographs in a private gallery. Sample figures only.</p>
-          <p><a class="btn btn-dark" href="#book" data-i18n="book_this">Inquire</a></p>
-        </aside>
       </div>
     </section>
 
-    <section id="words">
+    <section id="story">
       <div class="wrap">
-        <p class="section-kicker" data-i18n="words_kicker">Kind words</p>
-        <h2 data-i18n="words_title">Sample reviews</h2>
-        <p class="lede" data-i18n="words_lede">These reviews are written for the layout only. They are not from real clients. Live reviews will be added after the first sessions.</p>
-        <div class="quotes">
-          <blockquote>
-            <p data-i18n="q1">“She made us feel so at ease. We forgot the camera was there.”</p>
-            <footer data-i18n="q1_cite">Olena — sample review</footer>
-          </blockquote>
-          <blockquote>
-            <p data-i18n="q2">“The photographs feel warm, like the afternoon itself.”</p>
-            <footer data-i18n="q2_cite">Maksym — sample review</footer>
-          </blockquote>
-          <blockquote>
-            <p data-i18n="q3">“Our little one usually hides, and somehow these still feel like us.”</p>
-            <footer data-i18n="q3_cite">Iryna — sample review</footer>
-          </blockquote>
+        <div class="story-block reveal">
+          <figure>
+            <img src="images/cups-circle.jpg" alt="Eight ceramic cups of coffee arranged in a circle on a round wooden board." width="1200" height="1800" loading="lazy">
+          </figure>
+          <div class="story-copy">
+            <p class="kicker" data-i18n="story_kicker">About us</p>
+            <h2 data-i18n="story_title">Hive and roast</h2>
+            <p data-i18n="story_p1">The name is the whole idea. Honey first, because it is older, and slower. Coffee beside it, because a morning often wants both.</p>
+            <p data-i18n="story_p2">We work with honey as it comes in — wildflower when the meadows are open, acacia when it is pale and clear, buckwheat when we want something darker. The jars are dated by the season, not dressed up as something they are not.</p>
+          </div>
+        </div>
+        <div class="story-block reverse reveal">
+          <figure>
+            <img src="images/iced.jpg" alt="A tall glass of iced coffee, with milk blooming through the dark brew." width="1400" height="935" loading="lazy">
+          </figure>
+          <div class="story-copy">
+            <p data-i18n="story_p3">The coffee is roasted in small lots and bagged for the week. One house blend you can rely on, a lighter morning roast, a honey-processed lot when we have it, and an espresso for milk.</p>
+            <p data-i18n="story_p4">If you already know which jar or bag you want, write to us. If you would rather stand at the counter and decide with a cup in your hand, ask for a time. Either way, it should feel unhurried.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="book">
-      <div class="wrap book-grid">
-        <div>
-          <p class="section-kicker" data-i18n="book_kicker">Booking</p>
-          <h2 data-i18n="book_title">Tell Natalia what you have in mind</h2>
-          <p class="lede" data-i18n="book_lede">This form is part of the demo and does not send a message yet. When the site is live, it will come through to Natalia. For now, use it to see how booking will work.</p>
-          <p data-i18n="book_side">Share a few dates that work, the kind of session you want, and anything useful — a proposal, a new baby, a family visiting. A sample deposit of 30% would hold the date once booking is open; final terms will be hers.</p>
-        </div>
-        <form id="booking-form" action="#" method="post" novalidate>
-          <div class="field">
-            <label for="f-name" data-i18n="f_name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-email" data-i18n="f_email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="f-phone" data-i18n="f_phone">Phone (optional)</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel">
-          </div>
-          <div class="field">
-            <label for="f-type" data-i18n="f_type">Session type</label>
-            <select id="f-type" name="type" required>
-              <option value="portrait" data-i18n="opt_portrait">Portrait</option>
-              <option value="couple" data-i18n="opt_couple">Couple</option>
-              <option value="family" data-i18n="opt_family">Family</option>
-              <option value="lifestyle" data-i18n="opt_lifestyle">Lifestyle</option>
-              <option value="mini" data-i18n="opt_mini">Mini session</option>
-              <option value="custom" data-i18n="opt_custom">Something else</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-date" data-i18n="f_date">Preferred date</label>
-            <input id="f-date" name="date" type="date">
-          </div>
-          <div class="field">
-            <label for="f-msg" data-i18n="f_msg">A few words about the session</label>
-            <textarea id="f-msg" name="message" rows="4"></textarea>
-          </div>
-          <button class="btn btn-dark" type="submit" data-i18n="f_submit">Send inquiry</button>
-          <div class="form-status" role="status" data-i18n="form_ok">This is a demo, so the form does not send yet. When Honey n Coffee is live, inquiries will come through here.</div>
-        </form>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="wrap">
-        <p class="section-kicker" data-i18n="faq_kicker">Questions</p>
-        <h2 data-i18n="faq_title">A few practical answers</h2>
-        <div class="faq">
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq1_q">How do I book?</button>
-            <div class="answer" data-i18n="faq1_a">Fill in the form with a few dates that work and the kind of session you want. When the site is live, Natalia will confirm by email and hold the date with a deposit.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq2_q">How long until we see the photographs?</button>
-            <div class="answer" data-i18n="faq2_a">Sample policy, for the layout: a small preview in about a week, and the full gallery within two to three weeks. The final timing will be set with Natalia.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq3_q">Do you travel?</button>
-            <div class="answer" data-i18n="faq3_a">Travel and the home area still need to be confirmed with Natalia and her city. That can be added here once it is decided.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq4_q">What is included?</button>
-            <div class="answer" data-i18n="faq4_a">Time together, simple guidance on what to wear and where to stand, and a set of edited photographs in a private online gallery. Prints and extra images can be added.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq5_q">What should we wear?</button>
-            <div class="answer" data-i18n="faq5_a">Soft, simple colors that work together. Large logos and very bright neons are harder to live with in the photographs. A short guide can be sent after booking.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq6_q">Can we add extra people?</button>
-            <div class="answer" data-i18n="faq6_a">Yes. Mention it when you book so the length of the session can be adjusted if needed.</div>
-          </div>
-          <div class="faq-item">
-            <button type="button" aria-expanded="false" data-i18n="faq7_q">What about deposits and changes?</button>
-            <div class="answer" data-i18n="faq7_a">Sample policy: a 30% deposit holds the date, and the rest is due before or on the day. A change with more than 48 hours’ notice can usually be moved; closer than that, the deposit may be kept. Final terms will be Natalia’s.</div>
-          </div>
+    <section class="order" id="order">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="order_kicker">How to order</p>
+        <h2 data-i18n="order_title">Send a message.</h2>
+        <p class="lede" data-i18n="order_lede">We take orders on Instagram. Tell us what you would like — a jar, a bag, a gift box, or a time to come in for a cup — and how many. We will write back with what we have, how to pay, and how to collect. There is no form on this page, and no phone number to keep you waiting on.</p>
+        <div class="order-box">
+          <a class="btn ig" href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+            </svg>
+            <span data-i18n="ig">Message @honeyncoffee</span>
+          </a>
         </div>
       </div>
     </section>
@@ -350,39 +262,27 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <p class="footer-brand">Honey <em>n</em> Coffee</p>
-          <p data-i18n="footer_tag">A photography studio in the making.</p>
-          <p data-i18n="footer_domain">Planned site: honeyncoffee.com (not registered yet). This page is a preview.</p>
+          <p class="footer-brand">Honey<em> n </em>Coffee</p>
+          <p data-i18n="footer_tag">Honey, coffee, and a short list of cups.</p>
         </div>
         <div>
-          <p><a href="#work" data-i18n="nav_work">Work</a><br>
-          <a href="#about" data-i18n="nav_about">About</a><br>
-          <a href="#packages" data-i18n="nav_packages">Packages</a><br>
-          <a href="#book" data-i18n="nav_book">Book</a></p>
+          <p>
+            <a href="#pantry" data-i18n="nav_shop">The pantry</a><br>
+            <a href="#cup" data-i18n="nav_cup">The cup</a><br>
+            <a href="#story" data-i18n="nav_story">Story</a><br>
+            <a href="#order" data-i18n="nav_order">Order</a>
+          </p>
         </div>
-        <div class="credits">
-          <p><strong data-i18n="credits_title">Photo credits</strong></p>
-          <p data-i18n="credits_intro">All photographs are free-license stock placeholders from Unsplash and Pexels, not Natalia’s work. Attribution is listed where the photographer’s name could be confirmed; the rest are credited to the source.</p>
-          <ul>
-            <li>Agung Pandit Wiguna — <a href="https://www.pexels.com/photo/man-standing-beside-his-wife-teaching-their-child-how-to-ride-bicycle-1128318/">Pexels</a></li>
-            <li>August de Richelieu — <a href="https://www.pexels.com/photo/4259140/">Pexels</a></li>
-            <li>Andrea Piacquadio — <a href="https://www.pexels.com/photo/pensive-grandmother-with-granddaughter-having-interesting-conversation-while-cooking-together-in-light-modern-kitchen-3768146/">Pexels</a></li>
-            <li>Guilherme Almeida — <a href="https://www.pexels.com/photo/1858175/">Pexels</a></li>
-            <li>Remaining photographs — <a href="https://unsplash.com">Unsplash</a> and <a href="https://www.pexels.com">Pexels</a>, free licenses</li>
-          </ul>
+        <div>
+          <p><a href="https://www.instagram.com/honeyncoffee/" rel="noopener noreferrer" target="_blank">Instagram</a></p>
         </div>
       </div>
-      <p class="copyright" data-i18n="copy">Honey n Coffee — demo preview. No bookings are taken on this page.</p>
+      <div class="legal">
+        <span data-i18n="copy">Honey n Coffee</span>
+        <span data-i18n="credits">Photographs from Unsplash and Pexels, including work by Roman Odintsov, Ekaterina Belinskaya, and Mykhailo Kaparchuk.</span>
+      </div>
     </div>
   </footer>
-
-  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photograph">
-    <button class="lightbox-ui lightbox-close" type="button" data-i18n-aria="lb_close" aria-label="Close">×</button>
-    <button class="lightbox-ui lightbox-prev" type="button" data-i18n-aria="lb_prev" aria-label="Previous photograph">‹</button>
-    <img alt="">
-    <button class="lightbox-ui lightbox-next" type="button" data-i18n-aria="lb_next" aria-label="Next photograph">›</button>
-    <div class="lightbox-cap"></div>
-  </div>
 
   <script src="app.js" defer></script>
 </body>

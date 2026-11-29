@@ -1,7 +1,5 @@
 # Honey n Coffee
 
-Demo photography website for Honey n Coffee. Photographs on the site are free-license placeholders, not the photographer’s finished work.
+A small shop for honey and coffee. Jars and bags to take home, and a short list of cups when the counter is open.
 
-Live preview: https://supersecretcrispycoder.github.io/honeyncoffee-site/
-
-Planned custom domain: honeyncoffee.com
+https://honeyncoffee.com
