@@ -1,118 +1,122 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Natalia Swan, Photographer · St. Petersburg, Florida</title>
-<meta name="description" content="Natalia Swan photographs people in natural light: portraits, children, families, couples, weddings and small businesses. Based in St. Petersburg, Florida. Sessions in English and Ukrainian.">
+<meta name="description" content="Natalia Swan photographs people in natural light: portraits, families and kids, couples, and small businesses. Based in St. Petersburg, Florida. Sessions in English and Ukrainian.">
 <link rel="canonical" href="https://honeyncoffee.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Natalia Swan, Photographer">
-<meta property="og:description" content="Portraits, families, weddings and commissions. St. Petersburg, Florida.">
+<meta property="og:description" content="Portraits, families, couples and brands. St. Petersburg, Florida.">
 <meta property="og:url" content="https://honeyncoffee.com/">
 <meta property="og:image" content="https://honeyncoffee.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FAF9F7">
+<meta name="theme-color" content="#F9F6F1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/ns-03-1600.webp">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('ns-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}})();</script>
+<script>(function(){try{var d=document.documentElement,p=new URLSearchParams(location.search),q=p.get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('ns-theme');if(t==='dark')d.setAttribute('data-theme','dark');var l=p.get('lang');l=(l==='uk'||l==='en')?l:localStorage.getItem('ns-lang');d.lang=(l==='en')?'en':'uk'}catch(e){}})();</script>
 <link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Natalia Swan Photography","url":"https://honeyncoffee.com/","image":"https://honeyncoffee.com/img/og.jpg","areaServed":["St. Petersburg, FL","Tampa Bay, FL"],"knowsLanguage":["en","uk"],"description":"Portrait, family, wedding and commercial photography."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Natalia Swan Photography","url":"https://honeyncoffee.com/","image":"https://honeyncoffee.com/img/og.jpg","areaServed":["St. Petersburg, FL","Tampa Bay, FL"],"knowsLanguage":["en","uk"],"description":"Portrait, family, couples and brand photography."}</script>
 </head>
 <body>
 <header class="nav on-hero" id="nav">
-  <a class="mark" href="#top" aria-label="Natalia Swan, back to top">Natalia Swan</a>
-  <nav class="links" aria-label="Main"><a href="#work">Work</a><a href="#commissions">Commissions</a><a href="#about">About</a><a href="#inquire">Inquire</a></nav>
+  <a class="mark" href="#top" data-i18n-aria="aria.top" aria-label="Natalia Swan, back to top">Natalia Swan</a>
+  <nav class="links" aria-label="Main"><a href="#work" data-i18n="nav.work">Work</a><a href="#sessions" data-i18n="nav.sessions">Sessions</a><a href="#about" data-i18n="nav.about">About</a><a href="#inquire" data-i18n="nav.book">Book</a></nav>
   <div class="tools">
-    <button class="theme" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark"><span class="t-l">Light</span><span class="t-s">/</span><span class="t-d">Dark</span></button>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <button class="lang" id="langToggle" type="button" aria-label="Switch language"><span class="l-uk">UA</span><span class="l-s">/</span><span class="l-en">EN</span></button>
+    <button class="theme" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark"><span class="t-l" data-i18n="theme.l">Light</span><span class="t-s">/</span><span class="t-d" data-i18n="theme.d">Dark</span></button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" data-i18n="menu.open">Menu</button>
   </div>
 </header>
 <div class="menu" id="menu" hidden>
-  <nav aria-label="Mobile"><a href="#work"><span>01</span>Work</a><a href="#commissions"><span>02</span>Commissions</a><a href="#about"><span>03</span>About</a><a href="#inquire"><span>04</span>Inquire</a></nav>
-  <p>St. Petersburg, Florida<br>Sessions in English &amp; Ukrainian</p>
+  <nav aria-label="Mobile"><a href="#work"><span>01</span><b data-i18n="nav.work">Work</b></a><a href="#sessions"><span>02</span><b data-i18n="nav.sessions">Sessions</b></a><a href="#about"><span>03</span><b data-i18n="nav.about">About</b></a><a href="#inquire"><span>04</span><b data-i18n="nav.book">Book</b></a></nav>
+  <p data-i18n-html="menu.foot">St. Petersburg, Florida<br>Sessions in English &amp; Ukrainian</p>
 </div>
 
 <main id="top">
 <section class="hero" aria-label="Natalia Swan">
   <div class="hero-plates">
-    <img class="h1i" width="1366" height="2048" src="img/ns-03-1600.webp" srcset="img/ns-03-800.webp 800w, img/ns-03-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" alt="A boy laughing in a green shark sweater, photographed by Natalia Swan" fetchpriority="high">
-    <img class="h2i" width="1366" height="2048" src="img/ns-11-1600.webp" srcset="img/ns-11-800.webp 800w, img/ns-11-1600.webp 1600w" sizes="50vw" alt="A small figure on the driveway in front of a white house" fetchpriority="high">
+    <img class="h1i" width="1366" height="2048" src="img/ns-03-1600.webp" srcset="img/ns-03-800.webp 800w, img/ns-03-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" data-ph="03" alt="" fetchpriority="high">
+    <img class="h2i" width="1366" height="2048" src="img/ns-11-1600.webp" srcset="img/ns-11-800.webp 800w, img/ns-11-1600.webp 1600w" sizes="50vw" data-ph="11" alt="" fetchpriority="high">
   </div>
   <div class="hero-type">
     <h1>Natalia Swan</h1>
-    <p>Photographs of people, in natural light</p>
+    <p data-i18n="hero.tag">Photographs of people, in natural light</p>
   </div>
-  <div class="hero-foot"><span>St. Petersburg, Florida</span><span class="hf-r">Portraits · Families · Weddings · Commissions</span><a href="#intro" class="cue" aria-label="Scroll to the work"><i></i>Scroll</a></div>
+  <div class="hero-foot"><span data-i18n="hero.loc">St. Petersburg, Florida</span><span class="hf-r" data-i18n="hero.list">Portraits · Family · Couples · Brands</span><a href="#intro" class="cue" data-i18n-aria="aria.scroll" aria-label="Scroll to the work"><i></i><span data-i18n="hero.scroll">Scroll</span></a></div>
 </section>
 
 <section class="intro" id="intro">
-  <p class="label rv">Studio note</p>
-  <p class="statement rv">I photograph people the way they look when nobody is asking them to look like anything. Kids halfway through a run. Two people between sentences. A shop owner at her own counter. <em>Natural light, a little direction, and a lot of waiting.</em></p>
+  <p class="statement rv" data-i18n-html="intro">Hi, I'm Natalia. I photograph families, kids, couples and small businesses in natural light, here in St. Petersburg and around Tampa Bay. <em>Relaxed sessions, honest pictures, and a gallery you'll want to look at.</em></p>
 </section>
 
 <section class="work" id="work" aria-label="Selected work">
-<header class="sec-head rv"><p class="label">Selected work</p><p class="sec-meta">Six plates · 2026</p></header>
-<figure class="plate p-full rv"><button type="button" class="pl" data-i="15" aria-label="View photograph 1, Afternoon on the grass"><img src="img/ns-16-1600.webp" srcset="img/ns-16-800.webp 800w, img/ns-16-1600.webp 1600w" sizes="100vw" width="1600" height="1067" data-full="img/ns-16-1600.webp" alt="Afternoon on the grass. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>01</span>Afternoon on the grass</figcaption></figure>
-<div class="spread s-75"><figure class="plate a rv"><button type="button" class="pl" data-i="14" aria-label="View photograph 2, Running toward the camera"><img src="img/ns-15-1600.webp" srcset="img/ns-15-800.webp 800w, img/ns-15-1600.webp 1600w" sizes="(max-width:760px) 100vw, 56vw" width="1366" height="2048" data-full="img/ns-15-1600.webp" alt="Running toward the camera. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>02</span>Running toward the camera</figcaption></figure><figure class="plate b rv"><button type="button" class="pl" data-i="11" aria-label="View photograph 3, The red barn toy"><img src="img/ns-12-1600.webp" srcset="img/ns-12-800.webp 800w, img/ns-12-1600.webp 1600w" sizes="(max-width:760px) 72vw, 30vw" width="1366" height="2048" data-full="img/ns-12-1600.webp" alt="The red barn toy. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>03</span>The red barn toy</figcaption></figure></div>
-<div class="spread s-tri"><figure class="plate a rv"><button type="button" class="pl" data-i="6" aria-label="View A pause on the driveway"><img src="img/ns-07-1600.webp" srcset="img/ns-07-800.webp 800w, img/ns-07-1600.webp 1600w" sizes="(max-width:760px) 72vw, 22vw" width="1366" height="2048" data-full="img/ns-07-1600.webp" alt="A pause on the driveway. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>04</span>A pause on the driveway</figcaption></figure><figure class="plate b rv"><button type="button" class="pl" data-i="16" aria-label="View Portrait, natural light"><img src="img/ns-17-1600.webp" srcset="img/ns-17-800.webp 800w, img/ns-17-1600.webp 1600w" sizes="(max-width:760px) 80vw, 20vw" width="1366" height="2048" data-full="img/ns-17-1600.webp" alt="Portrait, natural light. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>05</span>Portrait, natural light</figcaption></figure><figure class="plate c rv"><button type="button" class="pl" data-i="4" aria-label="View Reaching for the branch"><img src="img/ns-05-1600.webp" srcset="img/ns-05-800.webp 800w, img/ns-05-1600.webp 1600w" sizes="(max-width:760px) 100vw, 22vw" width="1366" height="2048" data-full="img/ns-05-1600.webp" alt="Reaching for the branch. Photograph by Natalia Swan." decoding="async" loading="lazy"></button><figcaption><span>06</span>Reaching for the branch</figcaption></figure></div>
-<div class="all rv"><button type="button" class="all-btn" id="viewAll"><span>View all 17 photographs</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button></div>
+<header class="sec-head rv"><p class="label" data-i18n="work.label">Recent work</p></header>
+<figure class="plate p-full rv"><button type="button" class="pl" data-i="15"><img src="img/ns-16-1600.webp" srcset="img/ns-16-800.webp 800w, img/ns-16-1600.webp 1600w" sizes="100vw" width="1600" height="1067" data-ph="16" decoding="async" loading="lazy"></button></figure>
+<div class="spread s-75"><figure class="plate a rv"><button type="button" class="pl" data-i="14"><img src="img/ns-15-1600.webp" srcset="img/ns-15-800.webp 800w, img/ns-15-1600.webp 1600w" sizes="(max-width:760px) 100vw, 56vw" width="1366" height="2048" data-ph="15" decoding="async" loading="lazy"></button></figure><figure class="plate b rv"><button type="button" class="pl" data-i="11"><img src="img/ns-12-1600.webp" srcset="img/ns-12-800.webp 800w, img/ns-12-1600.webp 1600w" sizes="(max-width:760px) 72vw, 30vw" width="1366" height="2048" data-ph="12" decoding="async" loading="lazy"></button></figure></div>
+<div class="spread s-tri"><figure class="plate a rv"><button type="button" class="pl" data-i="6"><img src="img/ns-07-1600.webp" srcset="img/ns-07-800.webp 800w, img/ns-07-1600.webp 1600w" sizes="(max-width:760px) 72vw, 22vw" width="1366" height="2048" data-ph="07" decoding="async" loading="lazy"></button></figure><figure class="plate b rv"><button type="button" class="pl" data-i="16"><img src="img/ns-17-1600.webp" srcset="img/ns-17-800.webp 800w, img/ns-17-1600.webp 1600w" sizes="(max-width:760px) 80vw, 20vw" width="1366" height="2048" data-ph="17" decoding="async" loading="lazy"></button></figure><figure class="plate c rv"><button type="button" class="pl" data-i="4"><img src="img/ns-05-1600.webp" srcset="img/ns-05-800.webp 800w, img/ns-05-1600.webp 1600w" sizes="(max-width:760px) 100vw, 22vw" width="1366" height="2048" data-ph="05" decoding="async" loading="lazy"></button></figure></div>
+<div class="all rv"><button type="button" class="all-btn" id="viewAll"><span data-i18n="work.all">View all 17 photographs</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button></div>
 </section>
 
-<section class="commissions" id="commissions">
+<section class="commissions" id="sessions">
   <div class="c-head">
-    <p class="label rv">Commissions</p>
-    <h2 class="rv">What I take on</h2>
-    <p class="c-note rv">Most of my work is for families and small businesses around Tampa Bay. I also photograph weddings and travel for them. Every job is quoted on its own once we've talked. Pick one below and it will be filled in on the form.</p>
+    <p class="label rv" data-i18n="s.label">Sessions</p>
+    <h2 class="rv" data-i18n="s.h">What I photograph</h2>
+    <p class="c-note rv" data-i18n="s.note">Every session is a little different, so I quote each one after we've talked. Pick one below and the form will fill itself in.</p>
   </div>
   <ol class="index">
-<li class="rv"><a href="#inquire" data-session="Portraits &amp; Editorial"><span class="ix">01</span><span class="ct">Portraits <i>&amp;</i> Editorial</span><span class="cl">Individual portraits, headshots that don't look like headshots, and pictures for print.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Weddings &amp; Elopements"><span class="ix">02</span><span class="ct">Weddings <i>&amp;</i> Elopements</span><span class="cl">Small weddings and elopements, here or wherever you're getting married.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Baby &amp; Children"><span class="ix">03</span><span class="ct">Baby <i>&amp;</i> Children</span><span class="cl">Kids at their own pace, usually outside, usually moving.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Newborn &amp; Maternity"><span class="ix">04</span><span class="ct">Newborn <i>&amp;</i> Maternity</span><span class="cl">Quiet sessions at home in the first weeks, or in the months before.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Family &amp; Lifestyle"><span class="ix">05</span><span class="ct">Family <i>&amp;</i> Lifestyle</span><span class="cl">Your people, your house, your ordinary Sunday.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Couples &amp; Engagement"><span class="ix">06</span><span class="ct">Couples <i>&amp;</i> Engagement</span><span class="cl">An unhurried walk somewhere that means something to the two of you.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Personal Branding"><span class="ix">07</span><span class="ct">Personal Branding</span><span class="cl">Portraits of you and your work, for the website, the press kit, the next launch.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Commercial &amp; Product"><span class="ix">08</span><span class="ct">Commercial <i>&amp;</i> Product</span><span class="cl">Products, interiors and teams for local businesses, shot in good light.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
-<li class="rv"><a href="#inquire" data-session="Events &amp; Celebrations"><span class="ix">09</span><span class="ct">Events <i>&amp;</i> Celebrations</span><span class="cl">Birthdays, dinners, showers, the evening someone wants to remember.</span><span class="cg">Inquire<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
+<li class="rv"><a href="#inquire" data-session="Portraits"><span class="ix">01</span><span class="ct" data-i18n-html="s.portraits.t">Portraits</span><span class="cl" data-i18n="s.portraits.d"></span><span class="cg"><span data-i18n="s.go">Book</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
+<li class="rv"><a href="#inquire" data-session="Family &amp; Kids"><span class="ix">02</span><span class="ct" data-i18n-html="s.family.t">Family <i>&amp;</i> Kids</span><span class="cl" data-i18n="s.family.d"></span><span class="cg"><span data-i18n="s.go">Book</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
+<li class="rv"><a href="#inquire" data-session="Couples"><span class="ix">03</span><span class="ct" data-i18n-html="s.couples.t">Couples</span><span class="cl" data-i18n="s.couples.d"></span><span class="cg"><span data-i18n="s.go">Book</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
+<li class="rv"><a href="#inquire" data-session="Brand &amp; Commercial"><span class="ix">04</span><span class="ct" data-i18n-html="s.brand.t">Brand <i>&amp;</i> Commercial</span><span class="cl" data-i18n="s.brand.d"></span><span class="cg"><span data-i18n="s.go">Book</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span></a></li>
   </ol>
+  <div class="steps rv">
+    <p class="label" data-i18n="st.label">How booking works</p>
+    <ol>
+      <li><span class="sn">1</span><h3 data-i18n="st.1t">Send a quick note</h3><p data-i18n="st.1d">Tell me who's in the picture, roughly when, and where.</p></li>
+      <li><span class="sn">2</span><h3 data-i18n="st.2t">A relaxed, natural-light shoot</h3><p data-i18n="st.2d">No stiff poses. I'll gently show you where to stand and where to look.</p></li>
+      <li><span class="sn">3</span><h3 data-i18n="st.3t">Your private online gallery</h3><p data-i18n="st.3d">Pick your favorites and download them as soon as they're ready.</p></li>
+    </ol>
+  </div>
 </section>
 
 <section class="about" id="about">
-  <figure class="a-img rv"><img src="img/ns-04-1600.webp" srcset="img/ns-04-800.webp 800w, img/ns-04-1600.webp 1600w" sizes="(max-width:760px) 80vw, 24vw" width="1366" height="2048" alt="A laughing boy mid-jump on a shaded driveway, by Natalia Swan" loading="lazy"><figcaption>Mid-jump, from a Sunday session</figcaption></figure>
+  <figure class="a-img rv"><img src="img/ns-04-1600.webp" srcset="img/ns-04-800.webp 800w, img/ns-04-1600.webp 1600w" sizes="(max-width:760px) 80vw, 24vw" width="1366" height="2048" data-ph="04" alt="" loading="lazy"></figure>
   <div class="a-copy">
-    <p class="label rv">About</p>
-    <h2 class="rv">Hello, I'm Natalia.</h2>
-    <p class="rv">I live in St. Petersburg and work all over Tampa Bay, and further when someone asks. I shoot almost entirely in available light. My direction is light too: where to stand, where to look, and then I mostly stay out of the way until people forget I'm there.</p>
-    <p class="rv">Sessions can be in English or Ukrainian, whichever is easier for you. If you're not sure what you need yet, write anyway. Half my favorite shoots started with someone saying they hate having their picture taken.</p>
+    <p class="label rv" data-i18n="about.label">About</p>
+    <h2 class="rv" data-i18n="about.h">Hello, I'm Natalia.</h2>
+    <p class="rv about-q" data-i18n="about.q">Бо хтось сказав, що я грішний протягом шести днів, а в неділю я вправно доводжу всім, що я не грішний.</p>
     <p class="sig rv">Natalia Swan</p>
   </div>
 </section>
 
 <section class="inquire" id="inquire">
   <div class="i-head">
-    <p class="label rv">Inquire</p>
-    <h2 class="rv">Write to me</h2>
-    <p class="rv">A few lines are plenty: who's in the picture, roughly when, and where. I answer every note myself.</p>
-    <dl class="rv"><dt>Based in</dt><dd>St. Petersburg, Florida</dd><dt>Working</dt><dd>Tampa Bay and on location</dd><dt>Languages</dt><dd>English, Ukrainian</dd></dl>
+    <p class="label rv" data-i18n="i.label">Book</p>
+    <h2 class="rv" data-i18n="i.h">Write to me</h2>
+    <p class="rv" data-i18n="i.p">A few lines are plenty: who's in the picture, roughly when, and where. I answer every note myself.</p>
+    <dl class="rv"><dt data-i18n="i.dt1">Based in</dt><dd data-i18n="hero.loc">St. Petersburg, Florida</dd><dt data-i18n="i.dt2">Working</dt><dd data-i18n="i.dd2">Tampa Bay and on location</dd><dt data-i18n="i.dt3">Languages</dt><dd data-i18n="i.dd3">English, Ukrainian</dd></dl>
   </div>
   <div class="i-body">
     <form class="form rv" id="inquiry" action="https://formsubmit.co/ajax/chrisposillico7@gmail.com" method="POST" novalidate>
-      <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="f"><label for="f-session">Commission</label><select id="f-session" name="session" required><option value="">Choose one</option><option>Portraits &amp; Editorial</option><option>Weddings &amp; Elopements</option><option>Baby &amp; Children</option><option>Newborn &amp; Maternity</option><option>Family &amp; Lifestyle</option><option>Couples &amp; Engagement</option><option>Personal Branding</option><option>Commercial &amp; Product</option><option>Events &amp; Celebrations</option></select></div>
-      <div class="f"><label for="f-date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
-      <div class="f wide"><label for="f-msg">A little about it</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+      <div class="f"><label for="f-name" data-i18n="f.name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="f-email" data-i18n="f.email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <fieldset class="f wide fs" id="fs-session"><legend data-i18n="f.session">Session</legend><div class="pills"><label class="pill"><input type="radio" name="session" value="Portraits" required><span data-i18n-html="s.portraits.p">Portraits</span></label><label class="pill"><input type="radio" name="session" value="Family &amp; Kids"><span data-i18n-html="s.family.p">Family &amp; Kids</span></label><label class="pill"><input type="radio" name="session" value="Couples"><span data-i18n-html="s.couples.p">Couples</span></label><label class="pill"><input type="radio" name="session" value="Brand &amp; Commercial"><span data-i18n-html="s.brand.p">Brand &amp; Commercial</span></label></div></fieldset>
+      <fieldset class="f fs"><legend data-i18n="f.contact">Best way to reach you</legend><div class="pills"><label class="pill"><input type="radio" name="contact" value="Email" checked><span data-i18n="c.email">Email</span></label><label class="pill"><input type="radio" name="contact" value="Text"><span data-i18n="c.text">Text</span></label><label class="pill"><input type="radio" name="contact" value="WhatsApp"><span data-i18n="c.whatsapp">WhatsApp</span></label></div></fieldset>
+      <div class="f"><label for="f-phone" data-i18n="f.phone">Phone or WhatsApp (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-i18n-ph="f.phoneph" placeholder="+1 727 000 0000"></div>
+      <div class="f wide"><label for="f-date" data-i18n="f.date">Date, if you have one</label><input id="f-date" name="date" type="date"></div>
+      <div class="f wide"><label for="f-msg" data-i18n="f.msg">A little about it</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="f-foot wide"><button class="send" type="submit"><span>Send</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button><p class="form-err" role="alert" hidden></p></div>
+      <div class="f-foot wide"><button class="send" type="submit"><span data-i18n="f.send">Send</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button><p class="form-err" role="alert" hidden></p></div>
     </form>
     <div class="done" id="done" tabindex="-1" hidden>
-      <p class="label">Received</p>
-      <h3>Thank you, <span data-f="name"></span>.</h3>
-      <p>Your note about <span data-f="session"></span><span data-f="when"></span> is with me. I'll write back soon, usually within a day or two.</p>
-      <button type="button" id="again" class="txt">Send another note</button>
+      <p class="label" data-i18n="d.label">Received</p>
+      <h3 id="doneH"></h3>
+      <p id="doneP"></p>
+      <button type="button" id="again" class="txt" data-i18n="d.again">Send another note</button>
     </div>
   </div>
 </section>
@@ -120,16 +124,17 @@
 
 <footer class="foot">
   <p class="f-name">Natalia Swan</p>
-  <div class="f-cols"><p>St. Petersburg, Florida<br>Sessions in English &amp; Ukrainian</p><p><a href="#inquire">Inquire</a><br><a href="#top">Back to top</a></p><p>All photographs © Natalia Swan, 2026.<br>Set in Cormorant Garamond &amp; Inter.</p></div>
+  <div class="f-cols"><p data-i18n-html="menu.foot">St. Petersburg, Florida<br>Sessions in English &amp; Ukrainian</p><p><a href="#inquire" data-i18n="nav.book">Book</a><br><a href="#top" data-i18n="foot.top">Back to top</a></p><p data-i18n="foot.c">All photographs © Natalia Swan, 2026.</p></div>
 </footer>
 
-<div class="lib" hidden aria-hidden="true"><span data-full="img/ns-01-1600.webp" data-cap="Under the pine" data-alt="Under the pine. Photograph by Natalia Swan."></span><span data-full="img/ns-02-1600.webp" data-cap="Home in the frame" data-alt="Home in the frame. Photograph by Natalia Swan."></span><span data-full="img/ns-03-1600.webp" data-cap="Laughing in the shark sweater" data-alt="Laughing in the shark sweater. Photograph by Natalia Swan."></span><span data-full="img/ns-04-1600.webp" data-cap="Jump" data-alt="Jump. Photograph by Natalia Swan."></span><span data-full="img/ns-05-1600.webp" data-cap="Reaching for the branch" data-alt="Reaching for the branch. Photograph by Natalia Swan."></span><span data-full="img/ns-06-1600.webp" data-cap="Small, in front of the house" data-alt="Small, in front of the house. Photograph by Natalia Swan."></span><span data-full="img/ns-07-1600.webp" data-cap="A pause on the driveway" data-alt="A pause on the driveway. Photograph by Natalia Swan."></span><span data-full="img/ns-08-1600.webp" data-cap="Playing on the lawn" data-alt="Playing on the lawn. Photograph by Natalia Swan."></span><span data-full="img/ns-09-1600.webp" data-cap="Across the lawn, under the swing" data-alt="Across the lawn, under the swing. Photograph by Natalia Swan."></span><span data-full="img/ns-10-1600.webp" data-cap="Shark sweater, shallow focus" data-alt="Shark sweater, shallow focus. Photograph by Natalia Swan."></span><span data-full="img/ns-11-1600.webp" data-cap="On the driveway in front of the house" data-alt="On the driveway in front of the house. Photograph by Natalia Swan."></span><span data-full="img/ns-12-1600.webp" data-cap="The red barn toy" data-alt="The red barn toy. Photograph by Natalia Swan."></span><span data-full="img/ns-13-1600.webp" data-cap="Crouched on the driveway" data-alt="Crouched on the driveway. Photograph by Natalia Swan."></span><span data-full="img/ns-14-1600.webp" data-cap="Tree, toy, and a raised hand" data-alt="Tree, toy, and a raised hand. Photograph by Natalia Swan."></span><span data-full="img/ns-15-1600.webp" data-cap="Running toward the camera" data-alt="Running toward the camera. Photograph by Natalia Swan."></span><span data-full="img/ns-16-1600.webp" data-cap="Afternoon on the grass" data-alt="Afternoon on the grass. Photograph by Natalia Swan."></span><span data-full="img/ns-17-1600.webp" data-cap="Portrait, natural light" data-alt="Portrait, natural light. Photograph by Natalia Swan."></span></div>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
-  <div class="lb-bar"><span class="lb-count">01 / 17</span><span class="lb-cap"></span><button type="button" class="lb-x">Close</button></div>
+<div class="lib" hidden aria-hidden="true"><span data-full="img/ns-01-1600.webp" data-ph="01"></span><span data-full="img/ns-02-1600.webp" data-ph="02"></span><span data-full="img/ns-03-1600.webp" data-ph="03"></span><span data-full="img/ns-04-1600.webp" data-ph="04"></span><span data-full="img/ns-05-1600.webp" data-ph="05"></span><span data-full="img/ns-06-1600.webp" data-ph="06"></span><span data-full="img/ns-07-1600.webp" data-ph="07"></span><span data-full="img/ns-08-1600.webp" data-ph="08"></span><span data-full="img/ns-09-1600.webp" data-ph="09"></span><span data-full="img/ns-10-1600.webp" data-ph="10"></span><span data-full="img/ns-11-1600.webp" data-ph="11"></span><span data-full="img/ns-12-1600.webp" data-ph="12"></span><span data-full="img/ns-13-1600.webp" data-ph="13"></span><span data-full="img/ns-14-1600.webp" data-ph="14"></span><span data-full="img/ns-15-1600.webp" data-ph="15"></span><span data-full="img/ns-16-1600.webp" data-ph="16"></span><span data-full="img/ns-17-1600.webp" data-ph="17"></span></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" data-i18n-aria="lb.label" aria-label="Photograph viewer" hidden>
+  <div class="lb-bar"><span class="lb-count">01 / 17</span><button type="button" class="lb-x" data-i18n="lb.close">Close</button></div>
   <figure class="lb-fig"><img alt=""></figure>
-  <button type="button" class="lb-prev" aria-label="Previous photograph"><span>Prev</span></button>
-  <button type="button" class="lb-next" aria-label="Next photograph"><span>Next</span></button>
+  <button type="button" class="lb-prev" data-i18n-aria="lb.prev" aria-label="Previous photograph"><span data-i18n="lb.prevt">Prev</span></button>
+  <button type="button" class="lb-next" data-i18n-aria="lb.next" aria-label="Next photograph"><span data-i18n="lb.nextt">Next</span></button>
 </div>
+<script src="i18n.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>
