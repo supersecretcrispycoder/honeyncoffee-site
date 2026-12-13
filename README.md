@@ -1,5 +1,5 @@
-# Honey n Coffee
+# Natalia Swan Photography
 
-A small shop for honey and coffee. Jars and bags to take home, gift boxes, and a short list of cups when the counter is open.
+Static portfolio and booking site for Natalia Swan, served at https://honeyncoffee.com via GitHub Pages.
 
-https://honeyncoffee.com
+All photographs © Natalia Swan.
