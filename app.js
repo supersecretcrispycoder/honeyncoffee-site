@@ -1,8 +1,8 @@
 (()=>{
 const I=window.NSI,t=(k,o)=>I.t(k,o);
 const root=document.documentElement,tg=document.getElementById('themeToggle'),meta=document.querySelector('meta[name=theme-color]');
-const apply=th=>{const d=th==='dark';if(d)root.setAttribute('data-theme','dark');else root.removeAttribute('data-theme');tg.setAttribute('aria-pressed',String(d));tg.setAttribute('aria-label',t(d?'aria.theme.light':'aria.theme.dark'));meta.setAttribute('content',d?'#100E0C':'#F9F6F1')};
-apply(root.getAttribute('data-theme')==='dark'?'dark':'light');
+const apply=th=>{const d=th==='dark';root.setAttribute('data-theme',d?'dark':'light');tg.setAttribute('aria-pressed',String(d));tg.setAttribute('aria-label',t(d?'aria.theme.light':'aria.theme.dark'));meta.setAttribute('content',d?'#100E0C':'#F9F6F1')};
+apply(root.getAttribute('data-theme')==='light'?'light':'dark');
 tg.addEventListener('click',()=>{const th=root.getAttribute('data-theme')==='dark'?'light':'dark';apply(th);try{localStorage.setItem('ns-theme',th)}catch(e){}if(new URLSearchParams(location.search).has('theme')){const u=new URL(location.href);u.searchParams.delete('theme');history.replaceState(null,'',u.pathname+u.search+u.hash)}});
 
 /* nav over hero */

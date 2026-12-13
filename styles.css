@@ -27,7 +27,7 @@ h2{font:300 clamp(40px,4.6vw,66px)/1.02 var(--serif);letter-spacing:-.01em;margi
 .tools{justify-self:end;display:flex;gap:26px;align-items:center}
 .lang{display:inline-flex;gap:7px;font:400 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:6px 0}
 .lang span{opacity:.55;transition:opacity .3s}.lang .l-s{opacity:.3}
-:root:not([lang=en]) .lang .l-uk,:root[lang=en] .lang .l-en{opacity:1}
+:root:not([lang=uk]) .lang .l-en,:root[lang=uk] .lang .l-uk{opacity:1}
 .theme{display:inline-flex;gap:7px}
 .theme span{opacity:.55;transition:opacity .3s}
 .theme .t-s{opacity:.3}
@@ -332,3 +332,5 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 
 .f label.pill{margin:0;text-transform:none;letter-spacing:.03em;color:var(--ink);font:400 13px/1 var(--sans)}
 .pill span{text-transform:none}
+
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;text-transform:none;letter-spacing:0}
