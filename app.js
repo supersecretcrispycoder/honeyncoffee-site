@@ -23,14 +23,15 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
 }else rv.forEach(el=>el.classList.add('in'));
 
 /* lightbox */
-const plates=[...document.querySelectorAll('.pl')];
+const plates=[...document.querySelectorAll('.lib span')];
 const lb=document.getElementById('lb'),im=lb.querySelector('img'),ct=lb.querySelector('.lb-count'),cap=lb.querySelector('.lb-cap');
 const pad=n=>String(n).padStart(2,'0');
 let i=0,last=null;
-const show=n=>{i=(n+plates.length)%plates.length;const s=plates[i].querySelector('img');im.style.opacity=0;im.onload=()=>{im.style.opacity=1};im.src=s.dataset.full;im.alt=s.alt;if(im.complete)im.style.opacity=1;ct.textContent=pad(i+1)+' / '+pad(plates.length);cap.textContent=plates[i].closest('figure').querySelector('figcaption').lastChild.textContent};
+const show=n=>{i=(n+plates.length)%plates.length;const s=plates[i];im.style.opacity=0;im.onload=()=>{im.style.opacity=1};im.src=s.dataset.full;im.alt=s.dataset.alt;if(im.complete)im.style.opacity=1;ct.textContent=pad(i+1)+' / '+pad(plates.length);cap.textContent=s.dataset.cap};
 const open=n=>{last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.lb-x').focus()};
 const close=()=>{lb.hidden=true;document.body.style.overflow='';last&&last.focus()};
-plates.forEach((b,n)=>b.addEventListener('click',()=>open(n)));
+[...document.querySelectorAll('.pl')].forEach(b=>b.addEventListener('click',()=>open(+b.dataset.i)));
+const va=document.getElementById('viewAll');va.addEventListener('click',()=>open(0));
 lb.querySelector('.lb-x').onclick=close;
 lb.querySelector('.lb-prev').onclick=()=>show(i-1);
 lb.querySelector('.lb-next').onclick=()=>show(i+1);
