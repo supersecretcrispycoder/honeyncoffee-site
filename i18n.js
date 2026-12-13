@@ -50,6 +50,8 @@ const UK={
 'title':'Natalia Swan — фотографка: портрети та бренди в Сент-Пітерсберзі й Тампа\u2011Бей','desc':'Фотографка в Сент-Пітерсберзі, Флорида: портрети, сім\u2019ї, пари та бренди в Тампі, Клірвотері й усьому Тампа\u2011Бей. Зйомки українською та англійською.'
 };
 const ALT={
+'poodle':['A brown poodle wearing a black turtleneck','Коричневий пудель у чорному гольфі'],
+'puppy':['A wet puppy with a spiky mohawk sitting in a sink','Мокре цуценя зі скуйовдженим чубчиком сидить у раковині'],
 'action':['A photographer in profile adjusting her camera on a studio set','Фотографка в профіль налаштовує камеру на студійній зйомці'],
 'kneel':['A photographer kneeling with her camera beside studio lights','Фотографка стоїть навколішки з камерою біля студійного світла'],
 'silhouette':['Silhouette of a photographer holding a long lens','Силует фотографки з довгим об\u2019єктивом'],
